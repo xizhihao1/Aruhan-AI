@@ -1,29 +1,29 @@
-# Aruhan v2.1.35
+# Aruhan v2.1.36
 
-**Release date / 发布日期：2026-11-28** · [CN checksums / 国内版校验和](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.35/SHA256SUMS) · [INTL checksums / 国际版校验和](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.35/SHA256SUMS) · [Gitee](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.35)
+**Release date / 发布日期：2026-11-28** · [CN checksums / 国内版校验和](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/SHA256SUMS) · [INTL checksums / 国际版校验和](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.36/SHA256SUMS) · [Gitee](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.36)
 
-**⬇ [下载 / Download](https://github.com/xizhihao1/Aruhan-AI/releases/tag/v2.1.35)**
+**⬇ [下载 / Download](https://github.com/xizhihao1/Aruhan-AI/releases/tag/v2.1.36)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Setup-2.1.35-cn.exe)** —
-[macOS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-amd64-cn) · [Linux](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-amd64-2.1.35-cn.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Setup-2.1.36-cn.exe)** —
+[macOS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-amd64-cn) · [Linux](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-amd64-2.1.36-cn.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Setup-2.1.35-cn.exe) |
-| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-CLI-Setup-2.1.35-cn.exe) · [桌面](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Desktop-Setup-2.1.35-cn.exe) · [Factory](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Factory-Setup-2.1.35-cn.exe) |
-| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-windows-amd64-2.1.35-cn.zip) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-windows-arm64-2.1.35-cn.zip) |
-| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | 桌面应用 | 原生应用；headless 构建用浏览器打开界面。 | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-darwin-amd64-2.1.35-cn.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-darwin-arm64-2.1.35-cn.tar.gz) |
-| Linux | 桌面应用 | headless 二进制，启动后用浏览器打开界面。 | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-linux-amd64-cn) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-amd64-2.1.35-cn.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-arm64-2.1.35-cn.tar.gz) |
-| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-vscode-cn.vsix) |
-| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Setup-2.1.36-cn.exe) |
+| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-CLI-Setup-2.1.36-cn.exe) · [桌面](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Desktop-Setup-2.1.36-cn.exe) · [Factory](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Factory-Setup-2.1.36-cn.exe) |
+| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-windows-amd64-2.1.36-cn.zip) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-windows-arm64-2.1.36-cn.zip) |
+| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | 桌面应用 | 原生应用；headless 构建用浏览器打开界面。 | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-darwin-amd64-2.1.36-cn.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-darwin-arm64-2.1.36-cn.tar.gz) |
+| Linux | 桌面应用 | headless 二进制，启动后用浏览器打开界面。 | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-linux-amd64-cn) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-amd64-2.1.36-cn.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-arm64-2.1.36-cn.tar.gz) |
+| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-vscode-cn.vsix) |
+| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](https://github.com/xizhihao1/Aruhan-AI/blob/main/INSTALL.md)；
 完整资产列表在页面最下方。
@@ -31,103 +31,108 @@
 ## 中文
 
 
-v2.1.35 让跨会话协同在每个表面真正执行工作，并修复了验证过程中发现的多个
-生产问题。
+v2.1.36 把请求超时做成显式、可配置、且能被正确上报的机制；移除了几处会
+静默截断正常长任务的硬上限；同时修复了一个让 agent 根本无法调用 MCP 工具
+的分发缺陷。
 
-### 对等消息可以唤醒所有客户端
+### 可配置的 per-request 超时
 
-其他 Aruhan 会话发来的消息现在会在接收方空闲时自动开始一轮，忙碌时排在
-当前回合之后：
+`aruhan.json` 新增共享 `timeouts` 段（毫秒）。加载时会规范化：0 表示内置
+默认，每个字段都会夹到安全范围，并修复互相矛盾的值（预警早于空闲、空闲
+小于硬上限、重试/排队预算小于硬上限）。修改后下一次请求即生效，无需重启
+daemon。桌面端收到 `config.changed` 后会清空并重新拉取超时契约；VS Code
+按需惰性读取。无论客户端缓存如何，daemon 对每个客户端都按同一份快照执行。
 
-- TUI 与 CLI/REPL：REPL 输入层无需回车即可被唤醒，已经输入半行的内容不会
-  丢失。
-- Desktop 与 VS Code：客户端把唤醒文本交给普通查询链路，输出、权限与取消
-  行为不变。
-- ACP/Factory worker：空闲 worker 把消息注入合成 `session/prompt`；站点
-  prompt 始终优先。
-- 无前端的 daemon 可用 `ARUHAN_PEER_DAEMON_AUTO=1` 显式开启。
+```json
+{
+  "timeouts": {
+    "first_token_ms": 600000,
+    "stream_idle_ms": 600000,
+    "stream_hard_limit_ms": 1200000,
+    "debate_stream_hard_limit_ms": 5400000,
+    "queue_wait_ms": 120000,
+    "llm_retry_budget_ms": 600000,
+    "mcp_connect_ms": 30000,
+    "mcp_call_ms": 30000,
+    "provider_http_ms": 120000
+  }
+}
+```
 
-`ack` 回执不会触发回合；`ARUHAN_PEER_AUTO_TURN=0` 可关闭自动回合，仅保留
-投递与提示。
+首 token、流空闲、slow 预警、普通/辩论硬上限、排队等待、LLM 重试预算、
+MCP 默认预算和 provider HTTP 兜底都读取这份快照。桌面、VS Code 与 daemon
+通过既有的 `config.timeouts` / `/api/runtime/contract` 拿到实际生效值。
 
-### 任务级定向
+### MCP 调用真正可用，且有真实预算
 
-`SendMessage` 新增可选 `task` 参数（`ListAgents` 展示的任务 ID 或任务名），
-信封以 `To.TaskID` 携带；CLI（`aruhan peers send --task`）与 `peer.send`
-RPC 同样支持。Desktop 按任务落位，VS Code 按会话落位，ACP worker 按 ACP
-会话落位。TUI/REPL 对未知目标明确拒绝，不会静默落到当前会话；消息保留在
-信箱，切到目标会话后可人工处理。`peer.set_context` 会把当前活动任务以
-`task_id`/`task_name` 登记到 `ListAgents`。
+- `MCP` 工具 schema 现在声明 `tool`、`args`、`timeout`。此前 `action=call`
+  会被参数过滤器静默丢掉，agent 根本无法调用服务器工具。
+- 每个 MCP server 支持 `connectTimeoutSec` 和 `callTimeoutSec`（1–3600 秒）。
+  实际预算取 server 配置与调用方 ctx 的较短者；engine 更长的工具预算不能再
+  覆盖 server 的显式上限。
+- HTTP、SSE、stdio 三种传输遵循同一规则。旧的 HTTP 绝对 30 秒上限和 stdio
+  固定等待已移除；30 秒只作为未配置时的默认值。
+- 调用级超时现在是明确的 `mcp call timed out` 错误。manager 不会在超时后
+  重连并再次调用工具，避免重复副作用。桌面 `mcp.connect` RPC 预算从 10 秒
+  提升到与 daemon 一致的 30 秒。
 
-### hold 消息、限流与审批回执
+### Provider 请求
 
-- `hold` 消息可通过 `aruhan peers accept`、daemon `peer.accept` RPC 或桌面
-  收件箱的“执行”按钮人工执行；accept 不是授权，工具仍走会话权限。
-- hold 消息 5 分钟未确认会过期，并向发送方回 `expired`。
-- 同一发送方 5 分钟最多 3 次自动唤醒；第 4 次回 `throttled`，消息留在信箱
-  可人工执行。
-- 自动回合会回 `needs_approval`，随后回 `approved` / `denied` /
-  `timed_out` / `cancelled`。
-- 审计事件：`peer.deliver`、`peer.wake`、`peer.throttle`、
-  `peer.hold_expired`、`peer.accept`（只含路由元数据与消息 ID）。
+- `provider.timeout_ms` 真正夹到文档承诺的 1000–300000ms，不再只处理负值。
+- 共享 Transport 的 `ResponseHeaderTimeout` 从 60s 提升到 180s。它才是真正
+  的上限：DeepSeek 等 catalog 配置的 180s 此前永远到不了。
+- 非流式调用在调用方没有 deadline 时受 LLM 重试预算约束，避免内层 HTTP
+  重试叠加成数十分钟。
+- 用户对内置供应商的 `streamIdleTimeoutSec` 覆盖现在会保留，不再被 catalog
+  合并静默丢弃。
 
-### 真实引擎里的 SendMessage
+### 超时按超时上报
 
-crew 的 `SendMessage` 先于 peer 工具注册，模型一直调用到 crew 版本；在非团队
-场景它总是返回 `unavailable`，即使 ListAgents 已经看见对方。现在无 mailbox
-时会回退到 peer bridge，工具描述也覆盖本机会话、局域网机器与 crew 邮箱。
+内部计时器取消流时，daemon 会记录原因（`first_token`、`stream_idle`、
+`queue_timeout`），并下发带 `timeout_kind` 的结构化 timeout 收尾，而不是
+误报成用户取消。后台任务会以 `status: "timeout"` 加同一原因落盘，轮询客户端
+可以区分"用户停止"和"等待超时"。
 
-### VS Code YOLO
+### 工具与子代理预算
 
-VS Code 选择 YOLO 后仍逐项审批，因为旧的 `autoApproveTools` 被映射成
-`auto`。现在 YOLO 原样传给 daemon。
-
-### 跨会话工具直接可见；账本可抗掉电
-
-`ListAgents` 与 `SendMessage` 现在进入每个 agent 的 Tier-0 工具列表，不再
-依赖 ToolSearch。此前 TUI 会话能在注册表里看见另一个会话，模型却会得出
-“本会话没有跨会话消息工具”的结论。
-
-`TaskLedger` 现在改名落盘前会 fsync，并保留 `ledger.json.bak`。本机多次
-非正常关机造成过一个 34,335 字节全 NUL 的账本；旧逻辑只能永久报损坏。
-写路径现在会恢复上一版有效备份，或把坏文件隔离为
-`ledger.corrupt-<UTC>.json` 后重建空账本。
+- `SpeechToText`（3 分钟）、`WebFetch`（2 分钟）、`WebSearch`（90 秒）、
+  `GitFetch`（90 秒）、`OCR`（2 分钟）、`LSP`（2 分钟）补齐显式 hint；
+  只读工具默认的 60 秒此前会误杀正常任务。
+- `tool_timeouts` 夹到 1 秒–20 分钟，与模型显式 timeout、命令预算的天花板
+  一致。
+- `run_in_background` 子代理改用 `context.WithoutCancel` 脱离工具 ctx。
+  此前 engine 在工具返回后立刻取消，后台代理基本一启动就被取消。
 
 ### 验证
 
-全部使用本地 mock 模型，无付费调用：TUI pty、REPL pty、无前端 daemon、
-Desktop 自动回合与收件箱“执行”（真实鼠标审批）、真实 VS Code 窗口 CDP、
-ACP worker、daemon `peer.accept`，以及两个 WSL 进程经真实局域网 IP 与 TLS
-bridge 通信，均产生了真实文件写入。新增的定向链路也已验证：Desktop 两个
-真实任务中消息只落在被寻址的任务、不进入当前任务；真实 VS Code 窗口中
-未知目标留在信箱，有效目标执行并被 ack。Go 与扩展重点测试通过；品牌、
-i18n、RPC schema 与 plan 检查通过。
-
-**已知缺口：** 未包含公网跨 NAT 中继；未跑真实 Factory 站点全链路，其驱动
-的 ACP worker 已验证。
+- 单元测试：超时规范化与快照热更新；provider 夹取与 catalog 合并；HTTP MCP
+  超时、调用方 deadline 优先、超时不重试；MCP schema 保留 `tool`/`args`；
+  后台子代理在父 ctx 取消后仍能完成。
+- 在发布分支上执行 `go build ./...`、`go vet`、受影响包测试与既有基线套件。
+- 本次验证未使用付费模型调用。
 
 </details>
 
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**⬇ [Download Aruhan for Windows](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Setup-2.1.35-cn.exe)** —
-[macOS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-amd64-cn) · [Linux](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-amd64-2.1.35-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan for Windows](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Setup-2.1.36-cn.exe)** —
+[macOS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-amd64-cn) · [Linux](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-amd64-2.1.36-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Setup-2.1.35-cn.exe) |
-| Windows | Separate installers | Install only the surface you need. | [CLI](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-CLI-Setup-2.1.35-cn.exe) · [Desktop](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Aruhan-Desktop-Setup-2.1.35-cn.exe) · [Factory](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/Factory-Setup-2.1.35-cn.exe) |
-| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-windows-amd64-2.1.35-cn.zip) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-windows-arm64-2.1.35-cn.zip) |
-| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app | Native app; headless builds serve the UI in a browser. | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-darwin-amd64-2.1.35-cn.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-darwin-arm64-2.1.35-cn.tar.gz) |
-| Linux | Desktop app | Headless binary; opens a local browser UI. | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-linux-amd64-cn) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-amd64-2.1.35-cn.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-linux-arm64-2.1.35-cn.tar.gz) |
-| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/aruhan-vscode-cn.vsix) |
-| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.35/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Setup-2.1.36-cn.exe) |
+| Windows | Separate installers | Install only the surface you need. | [CLI](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-CLI-Setup-2.1.36-cn.exe) · [Desktop](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Aruhan-Desktop-Setup-2.1.36-cn.exe) · [Factory](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/Factory-Setup-2.1.36-cn.exe) |
+| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-windows-amd64-2.1.36-cn.zip) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-windows-arm64-2.1.36-cn.zip) |
+| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app | Native app; headless builds serve the UI in a browser. | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-darwin-amd64-2.1.36-cn.tar.gz) · [Apple Silicon](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-darwin-arm64-2.1.36-cn.tar.gz) |
+| Linux | Desktop app | Headless binary; opens a local browser UI. | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-linux-amd64-cn) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-amd64-2.1.36-cn.tar.gz) · [arm64](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-linux-arm64-2.1.36-cn.tar.gz) |
+| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/aruhan-vscode-cn.vsix) |
+| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://github.com/xizhihao1/Aruhan-AI/releases/download/v2.1.36/SHA256SUMS) |
 
 Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](https://github.com/xizhihao1/Aruhan-AI/blob/main/INSTALL.md); the full asset list is at the bottom of this page.
@@ -135,89 +140,102 @@ Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 ## English
 
 
-v2.1.35 makes cross-session collaboration actually execute work on every
-surface, and fixes several production issues found while verifying it.
+v2.1.36 makes request timeouts explicit, configurable, and correctly
+reported. It also removes several hard caps that silently cut legitimate
+long-running work, and fixes an MCP dispatch bug that made tool calls
+unreachable from the agent.
 
-### A peer message can wake every client
+### Configurable per-request timeouts
 
-A message from another Aruhan session now starts a normal turn when the
-receiver is idle and queues behind the current turn when it is busy:
+`aruhan.json` now accepts a shared `timeouts` section (milliseconds). Values
+are normalized on load: zero means the built-in default, every field is clamped
+to a safe range, and inverted combinations are repaired (`slow warning` before
+`idle`, `idle` below the hard limit, retry/queue budgets below the hard limit).
+Changes apply on the next request without restarting the daemon. Desktop
+invalidates its cached timeout contract when `config.changed` arrives; VS Code
+reads the contract lazily. The daemon enforces the same snapshot for every
+client regardless.
 
-- TUI and CLI/REPL. The REPL input layer can be woken without pressing Enter;
-  a partially typed line is never discarded.
-- Desktop and VS Code. The client sends the wake text through its ordinary
-  query path, so output, permissions and cancellation stay unchanged.
-- ACP/Factory workers. An idle worker injects the message into a synthetic
-  `session/prompt`; station prompts always win.
-- Headless daemon deployments can opt in with `ARUHAN_PEER_DAEMON_AUTO=1`.
+```json
+{
+  "timeouts": {
+    "first_token_ms": 600000,
+    "stream_idle_ms": 600000,
+    "stream_hard_limit_ms": 1200000,
+    "debate_stream_hard_limit_ms": 5400000,
+    "queue_wait_ms": 120000,
+    "llm_retry_budget_ms": 600000,
+    "mcp_connect_ms": 30000,
+    "mcp_call_ms": 30000,
+    "provider_http_ms": 120000
+  }
+}
+```
 
-Acknowledgement envelopes never start a turn. `ARUHAN_PEER_AUTO_TURN=0`
-disables automatic turns while keeping delivery and notifications.
+The stream watchdog (first token, idle, slow warning, hard limit, queue wait),
+the LLM retry budget, the default MCP budgets and the provider HTTP fallback
+all read this snapshot. Desktop, VS Code and the daemon receive the effective
+values through the existing `config.timeouts` / `/api/runtime/contract`
+endpoints.
 
-### Task-level targeting
+### MCP calls are actually callable and have real budgets
 
-`SendMessage` accepts an optional `task` (a task ID or task name shown by
-`ListAgents`), and the envelope carries it as `To.TaskID`. The CLI
-(`aruhan peers send --task`) and the `peer.send` RPC accept the same field.
-Desktop routes the message to that task, VS Code to that session, and ACP
-workers to that ACP session. TUI/REPL reject an unknown target instead of
-silently running it in the active session, and the message stays in the inbox
-so it can be handled after switching sessions. `peer.set_context` keeps the
-active task visible in `ListAgents` as `task_id`/`task_name`.
+- The `MCP` tool schema now declares `tool`, `args` and `timeout`; previously
+  `action=call` was silently stripped by the parameter filter, so the agent
+  could not call a server tool at all.
+- Each MCP server accepts `connectTimeoutSec` and `callTimeoutSec` (1–3600
+  seconds). The effective budget is the shorter of the server value and the
+  caller context; a longer engine tool budget no longer overrides an explicit
+  server cap.
+- HTTP, SSE and stdio transports all follow the same rule. The old hard-coded
+  30-second absolute HTTP timeout and stdio wait are gone; 30 seconds remains
+  only as the default when nothing else is configured.
+- A call-level deadline is now a typed `mcp call timed out` error. The manager
+  no longer reconnects and re-invokes the tool after a timeout, which could
+  duplicate side effects. The desktop `mcp.connect` RPC budget was raised to
+  match the daemon's 30-second connect budget instead of 10 seconds.
 
-### Held messages, rate limits and approval receipts
+### Provider requests
 
-- `hold` messages can be executed from `aruhan peers accept`, the daemon
-  `peer.accept` RPC, or the desktop inbox's Execute button. Accept is not an
-  authorization; tools still use the session permission mode.
-- A held message not accepted within five minutes is expired and the sender
-  receives an `expired` receipt.
-- Automatic wakes are limited to three per sender per five minutes; the fourth
-  gets a `throttled` receipt and stays in the inbox for manual acceptance.
-- Peer-triggered turns report `needs_approval`, then
-  `approved` / `denied` / `timed_out` / `cancelled`.
-- Audit events: `peer.deliver`, `peer.wake`, `peer.throttle`,
-  `peer.hold_expired`, `peer.accept` (routing metadata and message IDs only).
+- `provider.timeout_ms` is clamped to the documented 1000–300000 ms instead of
+  only normalizing negatives.
+- The shared transport's `ResponseHeaderTimeout` was raised from 60s to 180s.
+  This was the real cap: catalog values such as DeepSeek's 180s could never be
+  reached before.
+- A non-streaming completion is bounded by the LLM retry budget when the caller
+  supplies no deadline, so inner HTTP retries cannot stack into tens of
+  minutes.
+- User `streamIdleTimeoutSec` overrides now survive the catalog merge for
+  built-in providers.
 
-### SendMessage works in the real engine
+### Timeouts are reported as timeouts
 
-The crew `SendMessage` tool is registered before the peer tool, so the model
-always reached the crew implementation. Outside a team mailbox it returned
-`unavailable`, even though ListAgents could see the other session. It now
-falls back to the peer bridge and its description names local sessions, LAN
-machines and crew mailboxes.
+When an internal timer cancels a stream, the daemon now records the reason
+(`first_token`, `stream_idle`, `queue_timeout`) and emits a structured timeout
+outcome with `timeout_kind`, instead of reporting it as a user cancellation.
+Background tasks store `status: "timeout"` with the same reason, so polling
+clients can distinguish "the user stopped it" from "nothing arrived in time".
 
-### VS Code YOLO
+### Tool and subagent budgets
 
-Selecting YOLO in VS Code still asked for every write approval because the
-legacy `autoApproveTools` flag was mapped to `auto`. YOLO now reaches the
-daemon unchanged.
-
-### Cross-session tools are visible; ledgers survive power loss
-
-`ListAgents` and `SendMessage` are now part of the Tier-0 tool list shown to
-every agent, instead of requiring ToolSearch. Without this, a TUI session
-could see that another session existed in the registry yet still tell the
-model it had no cross-session messaging tool.
-
-`TaskLedger` now fsyncs before rename and keeps `ledger.json.bak`. A machine
-with repeated unclean shutdowns produced a 34,335-byte all-NUL ledger; the
-old code could only report corruption forever. The write path now restores
-the last valid backup, or quarantines the bad file as
-`ledger.corrupt-<UTC>.json` and starts a fresh ledger.
+- `SpeechToText` (3m), `WebFetch` (2m), `WebSearch` (90s), `GitFetch` (90s),
+  `OCR` (2m) and `LSP` (2m) now have explicit hints; the read-only default of
+  60s was cutting legitimate work.
+- `tool_timeouts` values are clamped to 1s–20m, matching the model-supplied
+  timeout ceiling and the command budget ceiling.
+- A `run_in_background` subagent now detaches from the tool context with
+  `context.WithoutCancel`. Previously the engine's per-tool cancel fired as
+  soon as the tool returned, so "background" agents were usually cancelled
+  immediately.
 
 ### Verification
 
-Mock-model harnesses only, no paid calls: TUI pty, REPL pty, daemon headless,
-Desktop auto-turn and hold-inbox Execute with real approval clicks, real VS
-Code window over CDP, ACP worker, daemon `peer.accept`, and two WSL processes
-over a real LAN IP and TLS bridge all produced a real file write. The new
-targeting path was verified with two live Desktop tasks (the message ran only
-in the addressed task, not the active one) and a real VS Code window (unknown
-target stayed in the inbox, valid target ran and was acked). Focused Go and
-extension tests pass; brand, i18n, RPC schema and plan checks pass.
-
-**Known gaps:** public-NAT relay is not included. A real Factory station
-pipeline was not exercised end to end; the ACP worker it drives is verified.
+- Unit tests: timeout normalization and snapshot reload; provider clamp and
+  catalog merge; HTTP MCP server timeout, caller-deadline precedence and
+  no-retry-on-timeout; MCP schema retains `tool`/`args`; background subagent
+  survives parent cancellation.
+- `go build ./...`, `go vet`, the affected package tests and the existing
+  baseline suite were run on the release branch.
+- No paid model calls were used for this verification.
 
 </details>
