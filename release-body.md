@@ -52,6 +52,12 @@ v2.1.37 把模型相关命令在每个交互端统一成一个枢纽，并修复
 此前在枢纽里切换模型后，状态仍可能显示“未配置”，因为 `active_provider` 与
 `provider.model` 存在各端独立层。删除供应商仍只写共享层。
 
+### 自动续跑提示更可解释
+
+一个回合提前停止时，提示会用用户能理解的语言说明原因（未完成待办、代码未验证、
+影响检查、账本等），同一回合内相同构成只提示一次，不再重复刷屏。模型自身生成的
+提醒保持不变。
+
 ### 桌面首启由后端决定
 
 桌面首启向导改为由后端权威接口 `/api/onboarding/state`（可用供应商、已存凭据、
@@ -116,6 +122,13 @@ users who already configured a key.
 model switched inside the hub could still show as "not configured" because
 `active_provider` and `provider.model` live in the per-client layer. Provider
 removal still writes only the shared layer.
+
+### Clearer auto-continue notices
+
+When a turn stops before finishing, the notice now names the reason in
+user-facing terms (open todos, unverified code, impact checks, ledger), and
+the same composition is reported only once per turn instead of repeating.
+Model-generated nudges are unchanged.
 
 ### Desktop first run is decided by the backend
 
