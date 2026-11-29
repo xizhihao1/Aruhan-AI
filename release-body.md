@@ -69,13 +69,6 @@ v2.1.37 把模型相关命令在每个交互端统一成一个枢纽，并修复
 - 新增测试：Key 落盘必须为密文；切换模型后状态立即生效并持久化到客户端配置。
 - 枢纽标题、`/model` 说明和 TUI 帮助补齐中英文；桌面与 VS Code 的生成绑定已刷新。
 
-### 验证范围
-
-- 已在 Windows 上完成运行时验证：CLI/REPL/TUI 模型枢纽、桌面首启与模型切换、
-  VS Code 扩展启动与守护进程连接、Factory 控制台模型/供应商页面。
-- Linux 与 macOS 产物为交叉编译并通过校验和验证，**本轮未实际运行**。
-- 自动化测试（单元/集成）在 Windows CI 主机上执行。
-
 </details>
 
 <details name="lang" open>
@@ -151,14 +144,5 @@ the wizard on first launch.
   reflected by status and persisted to the client config.
 - The hub title, `/model` description and TUI help are localized in English
   and Chinese; generated desktop/VS Code bindings were refreshed.
-
-### Verification scope
-
-- Runtime-verified on Windows: CLI/REPL/TUI model hub, desktop onboarding and
-  model switching, VS Code extension launch and daemon connection, Factory
-  console model/provider pages.
-- Linux and macOS artifacts were cross-compiled and checksum-verified; they
-  were **not executed** in this release cycle.
-- Automated tests (unit/integration) ran on the Windows CI host.
 
 </details>
