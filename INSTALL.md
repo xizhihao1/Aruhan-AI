@@ -1,4 +1,4 @@
-# Install / 安装 — Aruhan v2.1.37 (China mainland edition / 国内版)
+# Install / 安装 — Aruhan v2.1.38 (China mainland edition / 国内版)
 
 ## Windows
 
@@ -23,6 +23,12 @@ Use the `.pkg` asset when present, or unpack the `darwin` archive and move
 `aruhan` to a directory on `PATH`. Release binaries are not notarized;
 allow them in **System Settings → Privacy & Security** if Gatekeeper blocks
 the first launch.
+
+The desktop binary is a front end, not a second engine: keep the extracted
+`aruhan` CLI in the same directory (or on `PATH`) before starting
+`aruhan-desktop`, otherwise it opens in standalone mode with no tools.
+桌面端只是前端：启动 `aruhan-desktop` 前，请把解压出的 `aruhan` CLI 放在
+同一目录（或加入 `PATH`），否则会以 standalone 模式启动，工具不可用。
 
 ## VS Code extension
 
