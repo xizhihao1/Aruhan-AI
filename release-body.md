@@ -1,29 +1,29 @@
-# Aruhan v2.1.38
+# Aruhan v2.1.39
 
-**Release date / 发布日期：2026-11-30** · [CN checksums / 国内版校验和](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/SHA256SUMS) · [INTL checksums / 国际版校验和](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.38/SHA256SUMS) · [Gitee](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.38)
+**Release date / 发布日期：2026-11-30** · [CN checksums / 国内版校验和](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/SHA256SUMS) · [INTL checksums / 国际版校验和](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.39/SHA256SUMS) · [Gitee](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.39)
 
-**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.38)**
+**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.39)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Setup-2.1.38-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-amd64-2.1.38-cn.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Setup-2.1.39-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-amd64-2.1.39-cn.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Setup-2.1.38-cn.exe) |
-| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-CLI-Setup-2.1.38-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Desktop-Setup-2.1.38-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Factory-Setup-2.1.38-cn.exe) |
-| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-windows-amd64-2.1.38-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-windows-arm64-2.1.38-cn.zip) |
-| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-darwin-amd64-2.1.38-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-darwin-arm64-2.1.38-cn.tar.gz) |
-| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-amd64-2.1.38-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-arm64-2.1.38-cn.tar.gz) |
-| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-vscode-cn.vsix) |
-| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Setup-2.1.39-cn.exe) |
+| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-CLI-Setup-2.1.39-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Desktop-Setup-2.1.39-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Factory-Setup-2.1.39-cn.exe) |
+| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-windows-amd64-2.1.39-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-windows-arm64-2.1.39-cn.zip) |
+| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-darwin-amd64-2.1.39-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-darwin-arm64-2.1.39-cn.tar.gz) |
+| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-amd64-2.1.39-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-arm64-2.1.39-cn.tar.gz) |
+| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-vscode-cn.vsix) |
+| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md)；
 完整资产列表在页面最下方。
@@ -31,113 +31,117 @@
 ## 中文
 
 
-v2.1.38 是一个可靠性版本：Windows 干净安装后桌面端立即能找到引擎，长文档
-任务消耗的 token 明显减少，文档工具可以只读取/渲染模型真正需要的那一部分。
+v2.1.39 是任务边界与更新链路版本。新的用户消息或 peer 消息不会仅因为旧账本
+仍有未完成项就自动接管旧任务；用户可以查看、选择和恢复 parked work。本版还
+加入可校验的更新下载与 CLI、TUI、Desktop、VS Code、Factory 控制台启动提示，
+并让 TaskLedger 支持机器校验项、Factory 站点使用独立账本。
 
-### 干净安装也能找到引擎
+### 任务边界与续跑
 
-- 桌面端直接检查一体化安装包布局：即使进程在 Windows 刷新
-  `PATH`/`ARUHAN_BINARY` 之前启动，也能找到 `<root>\aruhan.exe` 与
-  `<root>\CLI\aruhan.exe`。全新安装 `Aruhan-Setup` 不再以 standalone 模式
-  打开，也不再出现“CLI binary not found”提示。
-- 所有 Windows 安装器在写完环境变量后广播
-  `WM_SETTINGCHANGE("Environment")`。新终端和开始菜单程序立即看到新的
-  `PATH`、`ARUHAN_BINARY`、`ARUHAN_BIN`，无需注销。广播是异步的，不会因为
-  某个窗口无响应而卡住安装器。
-- VS Code 扩展的外部 CLI 兜底现在检查真实安装目录：
-  `%LOCALAPPDATA%\Aruhan`、`...\CLI`、`...\DesktopWails`、
-  `...\desktop-wails`、`...\Factory\bin`；旧目录继续保留以兼容升级用户。
-- 发布说明明确：Linux/macOS 桌面端只是前端，需要把 `aruhan` CLI 放在同目录
-  或 `PATH` 中。
+- **work registry。** 每个任务有稳定的 work id，以及独立的账本、todo 桶和
+  longrun 断点，位于 `.aruhan/works/`。同一对话可以有多个 parked work，一个
+  任务的未完成项不会阻塞或续跑另一个任务。
+- **bounded turn。** 新的用户提示或 peer 消息默认是有界回合：历史可读作
+  上下文，但旧任务的 open work 只是基线，不是本回合的义务。只有显式续跑
+  （`继续`、`intent=continue`、已选择 work、结构化 peer task）才进入长任务
+  路径。
+- **未回答的用户回合归入历史。** 上一轮用户消息没有 assistant 回复时，下一个
+  有界回合会明确把它标为已中断的历史，而不是静默继续执行。
+- **parked work 选择器。** `work.list` / `work.select`、`aruhan works`、
+  TUI/REPL 的 `/works`、Desktop 的 Parked Work 视图、VS Code quick pick 和
+  命令面板读取同一份注册表。Desktop 卡片支持一键“继续”：选中 work、切换到
+  对应任务并入队显式 `继续`。
+- **模糊回滚在模型前拦截。** 没有 commit、轮次或文件目标的祈使式回滚，会在
+  交互端弹出阻塞式 AskUser 卡片；用户给出目标后写入
+  `<destructive-action-gate>` 并限定范围，取消则明确禁止回滚。“怎么回滚”
+  “不要回滚”“写一个 rollback 脚本”之类提问、否定或提及不会触发。peer、
+  goal、后台和非交互回合不弹卡，避免无人应答时挂起。
+- **工具按任务作用域。** 工具上下文跟随当前请求的 work，而不是进程单例
+  agent。TaskLedger 与 TodoWrite 写入所选 work 的作用域；压缩后的 task anchor
+  只列出当前 work 的未完成项。
 
-### 长文档任务更省 token
+### peer 协作
 
-- 对宣称更大窗口的模型，有效提示窗口上限为 200K token；
-  `ARUHAN_CONTEXT_BUDGET` 可覆盖，设为 `0` 关闭。128K/200K 窗口的模型不变。
-- `TaskLedger` 的写操作（`add`/`claim`/`close`）只返回计数和本次变更项，
-  只有显式 `list` 才返回未完成集合。40 项账本时单次写响应从约 8.1KB 降到
-  232–287B，连续 40 次 add 从约 168KB 降到 9.2KB。旧实现每次重发整份账本，
-  是长文档任务中重复上下文的最大来源。
-- `DeliverableImpact` 扫描增加缓存，摘要和引用列表有上限，文档 `read` 不再
-  被误判为编辑，避免收尾闸门反复扫描未变化的目录。
-- 未分页的 `Glob` 结果上限为 200，并返回明确的截断提示，不再静默淹没对话。
-- 注入的项目上下文改为追加到当前用户消息，不再改写历史中的 system 消息。
-  旧做法每轮都会破坏提示前缀，导致缓存命中率只有约 4%；追加方式保持供应商
-  的提示缓存。
-- 计费与 LLM 审计记录缓存命中/写入 token；Anthropic 主循环请求增加会话缓存
-  断点。没有缓存价格的供应商仍按普通输入价格计费。
+- **结构化 intent 与 refs。** peer 信封可携带
+  `intent=chat|new|continue|rollback|inspect` 与
+  `message|turn|commit|file|work|task` refs。普通文本（如“你好”）仍是有界
+  消息；只有 `kind=task intent=continue` 才能续跑指定任务。
+- **接收端校验 refs。** `file`、`commit`、`work`、`task` 在开跑前校验；缺失、
+  越界或未知引用返回 `invalid_refs`，不启动模型回合。`message`、`turn` 没有
+  跨进程持久查找，继续作为模型判断的提示。
+- **每 peer 信任策略。** `peers/policy.json` 按 peer 保存
+  `auto_turn`、`continue`、`stop`，默认 allow/allow/deny；设置里的 Peer Trust
+  编辑同一份策略，daemon/TUI/REPL/ACP 在开轮前执行。停/取消的无头覆盖仍是
+  `ARUHAN_PEER_CONTROL=1`。
+- **控制与回执。** `stop`/`cancel` 不启动模型；`hold` 留在信箱；
+  `accept`/`refuse` 仅确认。发送方在线时，Desktop/IDE、REPL、TUI、ACP 会把
+  审批状态回执发给发送方。
 
-### 文档工具：大纲、范围读取与渲染
+### TaskLedger 与 Factory
 
-- `DocumentEditor` 新增 `operation=outline`，支持 DOCX、XLSX、PPTX、PDF、
-  Markdown：标题、工作表与尺寸、幻灯片与备注、页数和结构统计，无需把全文
-  塞进上下文。
-- 读取支持页、幻灯片、工作表、行、段落范围，模型只取需要的部分。
-- `operation=render` 通过 LibreOffice 把指定页渲染成 PNG 并返回
-  `image_data_url`；支持视觉的模型直接收到图片，其他模型回退到文本提取与
-  结构检查。
-- PDF 文本优先使用 poppler `pdftotext -layout`，修复中文空格和命令空格丢失；
-  纯 Go 解析器保留为回退。Aruhan 生成的 PDF 现在嵌入 ToUnicode CMap，中文
-  可以复制、提取和校验。
+- **机器校验项。** TaskLedger 项可带显式 `verify_cmd`，只执行该命令；散文式
+  verify 断言绝不作为 shell 命令执行。opt-in 的 goal 闸门在命令失败时阻塞，
+  并在账本锁下写回状态与证据。
+- **不重复校验。** 已通过的 `verify_cmd` 项不会在每个 goal 回合重跑，除非
+  命令变化；失败、过期、未校验项仍会执行。
+- **Factory 站点独立账本。** 站点使用 `run-<id>/stations/<station>`，同一 run
+  的串行站点不再互相看到未完成项。goal 使用 `runs/jobs/<id>`，交互工作使用
+  自己的 work 作用域，启动 goal 不再归档共享的交互账本。
 
-### 权限与交互运行
+### 可校验更新与提示
 
-- `--permission-mode=acceptEdits`、`bypassPermissions`、`planReview` 保留
-  camelCase 拼写，重新可用。
-- 注册 `DocumentEditor`、`DocumentConverter`、`TaskLedger`、`TodoWrite`、
-  `Config`、`AskUser`，`acceptEdits` 不再把它们当作未知工具而静默拒绝文档
-  任务。
-- `query` 和管道模式没有审批界面，审批请求现在 2 秒后失败，不再每次等 60 秒；
-  `acceptEdits`/`auto` 下 `FileWrite` 仍需审批，Git 破坏性操作仍会询问。
+- `aruhan update [--check] [--product …]` 按发行版选择发布资产，下载后用发布
+  清单或供应商 digest 校验 SHA-256；清单缺失或不匹配时失败关闭。它先于试用期
+  闸门运行，过期构建仍可升级。
+- Desktop 设置可以下载安装包，但不会执行它。
+- TUI/REPL 最多每 24 小时检查一次对应发行版的发布源并打印启动提示；VS Code
+  激活时显示 Download / Later；Factory 控制台显示横幅。
+  `ARUHAN_NO_UPDATE_CHECK=1` 可关闭。
+- Gitee 发布 API 不返回 `html_url` 时，现在会按仓库和 tag 构造可用的发行版
+  发布页链接，不再给出空下载目标。
 
-### 协作与桌面端
+### 验证
 
-- peer 条目可以登记多个会话，任务可以定向到指定 peer 会话；没有匹配目标时
-  保持 hold，不再投递给错误会话；收件箱支持按任务过滤。
-- TaskLedger 按任务/运行隔离（含 ACP worker），并行任务不再共用一份完成度
-  账本。
-- goal 任务的账本目录改由 job id 解析（`.aruhan/runs/jobs/<id>`），长任务记录
-  持久化 `GoalID`；CLI、daemon、scheduler、worker、TUI、digest、show 共用同一
-  解析器。不带 `--job-id` 的手工 goal（含 TUI `/goal`）现在生成稳定的
-  `manual_<hex>` ID 和独立 job scope，不再共用 `runs/current`。旧账本只用于
-  升级前 `GoalID` 为空的记录，不做复制/迁移；新 goal 不会接管别的 goal 的
-  未完成项。
-- 子代理通过请求上下文继承父回合的 `LedgerDir`，子代理的 TaskLedger 写入父
-  任务作用域，不再回退到 `runs/current`。goal 工具、收尾闸门和自动续跑读取
-  同一个请求级目录。
-- peer 会话清扫只移除同一工作区的会话；工作区为空的 CLI/TUI 注册在 Desktop
-  同步后仍保留。
-- 桌面端行内消息编辑器随内容自动增高，提供明确的保存/取消按钮和快捷键提示。
+- Go 构建、query/peer/ledger/Factory 单测、Desktop 前端测试和 VS Code 扩展
+  构建通过。
+- 两个 work 的真实 Desktop 压缩（`COMPACTION_E2E_PASS`）、真实 Factory ACP
+  站点（`FACTORY_STATION_SMOKE_PASS`）、goal/work 账本作用域 harness、真实
+  Desktop 更新下载（`UPDATE_DOWNLOAD_E2E_PASS`）均使用本地 mock 通过，无付费
+  模型调用。
+- VS Code 真实窗口、TUI、REPL、Factory 控制台的更新提示已用低版本 fixture
+  检查；Gitee 下载目标已实测。
 
-### 测试与文档
+### 已知问题与升级说明
 
-- 新增回归测试覆盖安装器引擎查找、缓存计费、上下文注入稳定性、文档范围
-  读取/渲染/ToUnicode、权限模式、非交互审批、goal 任务与手工 goal 账本作用域、
-  子代理账本继承以及 peer/账本作用域。
-- 各端双语教程 PDF 与可编辑 Markdown 源已更新。
+- Windows 二进制仍未签名，首次运行可能出现 SmartScreen 提示。
+- 多 work 对话中的模糊指代（“那个/它”）仍由模型先询问，而不是强制弹出
+  选择器；工作选择器是显式路径。该项是 P2 观察项，不阻塞本版本。
+- peer 的 `message`/`turn` refs 只是提示；需要接收端校验时请使用 `file`、
+  `commit`、`work` 或 `task` refs。
+- 跨次版本升级 Factory 前请备份数据库。
 
 </details>
 
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Setup-2.1.38-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-amd64-2.1.38-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Setup-2.1.39-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-amd64-2.1.39-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Setup-2.1.38-cn.exe) |
-| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-CLI-Setup-2.1.38-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Aruhan-Desktop-Setup-2.1.38-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/Factory-Setup-2.1.38-cn.exe) |
-| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-windows-amd64-2.1.38-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-windows-arm64-2.1.38-cn.zip) |
-| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-darwin-amd64-2.1.38-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-darwin-arm64-2.1.38-cn.tar.gz) |
-| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-amd64-2.1.38-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-linux-arm64-2.1.38-cn.tar.gz) |
-| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/aruhan-vscode-cn.vsix) |
-| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.38/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Setup-2.1.39-cn.exe) |
+| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-CLI-Setup-2.1.39-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Aruhan-Desktop-Setup-2.1.39-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/Factory-Setup-2.1.39-cn.exe) |
+| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-windows-amd64-2.1.39-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-windows-arm64-2.1.39-cn.zip) |
+| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-darwin-amd64-2.1.39-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-darwin-arm64-2.1.39-cn.tar.gz) |
+| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-amd64-2.1.39-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-linux-arm64-2.1.39-cn.tar.gz) |
+| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/aruhan-vscode-cn.vsix) |
+| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.39/SHA256SUMS) |
 
 Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md); the full asset list is at the bottom of this page.
@@ -145,110 +149,114 @@ Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 ## English
 
 
-v2.1.38 is a reliability release: a clean Windows install now finds its
-engine immediately, long document tasks spend far fewer tokens, and the
-document tools can read and render only the part of a file the model needs.
+v2.1.39 is a task-boundary and update-path release. A new message or peer
+message no longer inherits an old unfinished task merely because its ledger is
+still open; users can see, select, and resume parked work explicitly. The
+release also adds verified update downloads and startup notices across the CLI,
+TUI, Desktop, VS Code and Factory console, plus machine-verifiable TaskLedger
+items and per-station Factory ledger scopes.
 
-### Clean installs find the engine
+### Task boundaries and continuation
 
-- The desktop now checks the combined-installer layout directly:
-  `<root>\aruhan.exe` and `<root>\CLI\aruhan.exe` are found even when the
-  process started before Windows refreshed `PATH`/`ARUHAN_BINARY`. A fresh
-  `Aruhan-Setup` install no longer opens in standalone mode with the
-  "CLI binary not found" banner.
-- Every Windows installer now broadcasts `WM_SETTINGCHANGE("Environment")`
-  after writing environment values. New terminals and Start-menu apps see
-  the new `PATH`, `ARUHAN_BINARY` and `ARUHAN_BIN` immediately instead of
-  waiting for a sign-out. The broadcast is asynchronous, so an unresponsive
-  window cannot stall the installer.
-- The VS Code extension's external-CLI fallback now checks the real install
-  locations: `%LOCALAPPDATA%\Aruhan`, `...\CLI`, `...\DesktopWails`,
-  `...\desktop-wails` and `...\Factory\bin`. Older locations remain as
-  compatibility fallbacks.
-- The release instructions now state that the Linux/macOS desktop binary is a
-  front end and needs the `aruhan` CLI in the same directory or on `PATH`.
+- **Work registry.** Each task now has a stable work id and its own ledger,
+  todo bucket and long-run checkpoint under `.aruhan/works/`. A conversation
+  can hold several parked works without one task's open items blocking or
+  resuming another.
+- **Bounded turns.** A new user prompt or peer message is a bounded turn by
+  default: history is readable as context, but the old task's open work is a
+  baseline, not an obligation. Only an explicit continuation — `继续`,
+  `intent=continue`, a selected work, or a structured peer task — enters the
+  long-run path.
+- **Interrupted user turns are history.** If the previous user message never
+  received an assistant reply, the next bounded turn names it as interrupted
+  history instead of silently continuing it.
+- **Parked-work selectors.** `work.list` / `work.select`, `aruhan works`, the
+  TUI/REPL `/works` command, the Desktop Parked Work view, the VS Code quick
+  pick and the command palette all read the same registry. The Desktop card
+  has one-click Resume, which selects the work, switches to its task and
+  enqueues an explicit `继续`.
+- **Ambiguous rollback is blocked before the model runs.** An imperative
+  rollback without a commit, turn or file target opens a blocking AskUser card
+  on interactive surfaces. A supplied target is scoped into a
+  `<destructive-action-gate>`; cancel explicitly forbids any rollback.
+  Questions, negations and mere mentions (“how do I roll back”, “write a
+  rollback script”) do not trigger the card. Peer, goal, background and
+  non-interactive turns are excluded so an unattended request cannot wait for
+  a human who is not there.
+- **Task-scoped tools.** Tool context now follows the request's work, not the
+  process singleton agent. TaskLedger and TodoWrite write to the selected
+  work's scope, and the post-compaction task anchor lists only that work's
+  open items.
 
-### Long document tasks cost less
+### Peer collaboration
 
-- The effective prompt window is capped at 200K tokens for models that
-  advertise larger windows. `ARUHAN_CONTEXT_BUDGET` overrides the cap, and
-  `0` disables it. Models with 128K/200K windows are unchanged.
-- `TaskLedger` write actions (`add`/`claim`/`close`) now return only counts
-  plus the changed item; only an explicit `list` returns the open set. With a
-  40-item ledger a write response drops from about 8.1KB to 232–287B, and 40
-  consecutive adds drop from about 168KB to 9.2KB. Previously every call
-  re-sent the full ledger, which made it the largest source of repeated
-  context in a long document run.
-- `DeliverableImpact` scans are memoized, excerpts and reference lists are
-  bounded, and a document `read` is no longer mistaken for an edit. This stops
-  the stop gate from rescanning the same unchanged tree.
-- Unpaginated `Glob` results are capped at 200 with an explicit truncation
-  hint instead of silently flooding the transcript.
-- Injected project context is appended to the current user message instead of
-  rewriting a mid-history system message. The rewrite invalidated the prompt
-  prefix on every turn; the append-only form preserves provider prompt caching.
-- Billing and the LLM audit now record cache-hit and cache-write tokens, and
-  Anthropic main-loop requests mark a conversation cache breakpoint. Providers
-  without a cache price still bill at the normal input rate.
+- **Structured intent and refs.** Peer envelopes can carry
+  `intent=chat|new|continue|rollback|inspect` and refs for
+  `message|turn|commit|file|work|task`. Plain text such as “你好” stays a
+  bounded message; only `kind=task intent=continue` can resume the targeted
+  task.
+- **Receiver-side ref checks.** `file`, `commit`, `work` and `task` refs are
+  verified before a turn starts. Missing, escaping or unknown refs return
+  `invalid_refs` and never start a model turn. `message` and `turn` remain
+  model-evaluated hints because there is no durable cross-process lookup.
+- **Per-peer trust.** `peers/policy.json` stores `auto_turn`, `continue` and
+  `stop` per peer; the defaults are allow/allow/deny. Settings → Peer Trust
+  edits the same policy, and daemon/TUI/REPL/ACP enforce it before starting a
+  turn. `ARUHAN_PEER_CONTROL=1` remains the headless override for stop/cancel.
+- **Control and receipts.** `stop`/`cancel` never start a model turn; `hold`
+  stays in the inbox; `accept`/`refuse` acknowledge it. Approval states are
+  forwarded back to the sender as status receipts on Desktop/IDE, REPL, TUI and
+  ACP when the sender is still online.
 
-### Document tools: outline, ranges and rendering
+### TaskLedger and Factory
 
-- `DocumentEditor` gains `operation=outline` for DOCX, XLSX, PPTX, PDF and
-  Markdown: headings, sheets and dimensions, slides and notes, page counts and
-  structural counts, without dumping the whole file into context.
-- Reads support page, slide, sheet, row and paragraph ranges, so the model can
-  fetch only the section it needs.
-- `operation=render` renders a page to PNG through LibreOffice and returns an
-  `image_data_url`. Vision-capable models receive the image; other models
-  fall back to text extraction and structural checks.
-- PDF text extraction prefers poppler `pdftotext -layout`, which fixes spaced
-  CJK text and lost spaces in commands; the pure-Go parser remains as a
-  fallback. PDFs generated by Aruhan now embed a ToUnicode CMap, so Chinese
-  text can be copied, extracted and verified.
+- **Machine-verifiable items.** TaskLedger items accept an explicit
+  `verify_cmd`; only that command is executed. Prose assertions are never run
+  as shell commands. The opt-in goal gate blocks on a failed command and writes
+  status/evidence back under the ledger lock.
+- **No repeated verification.** A passed `verify_cmd` item is not re-run on
+  every goal turn unless its command changes; failed, stale and unverified
+  items still run.
+- **Per-station Factory ledgers.** Factory stations use
+  `run-<id>/stations/<station>` scopes, so serial stations in one run no longer
+  see each other's open items. Goal jobs keep `runs/jobs/<id>`, interactive
+  work keeps its work scope, and the shared interactive ledger is never
+  archived by starting a goal.
 
-### Permissions and interactive runs
+### Verified updates and notices
 
-- `--permission-mode=acceptEdits`, `bypassPermissions` and `planReview` keep
-  their camelCase spelling and are accepted again.
-- `DocumentEditor`, `DocumentConverter`, `TaskLedger`, `TodoWrite`, `Config`
-  and `AskUser` are registered, so `acceptEdits` no longer treats them as
-  unknown tools and silently denies document work.
-- `query` and pipe mode have no approval UI. Approval requests there now fail
-  after 2 seconds instead of waiting 60 seconds each; `FileWrite` still
-  requires approval in `acceptEdits`/`auto`, and destructive Git tools still
-  ask.
+- `aruhan update [--check] [--product …]` selects the edition-scoped release
+  asset, downloads it, verifies SHA-256 from the release manifest or provider
+  digest, and fails closed on a missing or mismatched checksum. It runs before
+  the trial gate so an expired build can still upgrade.
+- Desktop Settings can download the installer without executing it.
+- TUI and REPL check the edition's release feed at most once per 24 hours and
+  print a startup hint; VS Code shows an activation notice with Download and
+  Later; the Factory console shows a banner. `ARUHAN_NO_UPDATE_CHECK=1` opts
+  out.
+- Gitee release API responses without `html_url` now produce a working
+  edition-scoped release link instead of an empty download target.
 
-### Collaboration and desktop
+### Verification
 
-- Peer entries can advertise multiple sessions, and tasks can be addressed to
-  a specific peer session. A peer with no target holds instead of delivering
-  to the wrong session; inbox filtering is task-aware.
-- TaskLedger scope is per task/run, including ACP workers, so parallel work
-  no longer shares one completion ledger.
-- Goal jobs now resolve their ledger from the job id
-  (`.aruhan/runs/jobs/<id>`), and long-run records persist `GoalID`. The CLI,
-  daemon, scheduler, worker, TUI, digest and show commands all use the same
-  resolver. Manual goals started without `--job-id` (including TUI `/goal`)
-  now receive a stable `manual_<hex>` id and their own job scope instead of
-  sharing `runs/current`. The legacy ledger is used only for pre-upgrade
-  records whose `GoalID` is empty, with no copy or migration; a new goal never
-  adopts another goal's open items.
-- Subagents inherit the parent turn's `LedgerDir` through the request context,
-  so a child's TaskLedger writes to the parent's task scope instead of
-  `runs/current`. Goal tools, the stop gate and continuation read the same
-  request-scoped directory.
-- Peer session sweeps only remove sessions from the same workspace; CLI/TUI
-  registrations with an empty workspace survive Desktop syncs.
-- The desktop inline message editor grows with its content and has explicit
-  Save/Cancel controls and a keyboard hint.
+- Go build, query/peer/ledger/Factory unit tests, Desktop frontend tests and
+  the VS Code extension build pass.
+- Real Desktop compaction across two works (`COMPACTION_E2E_PASS`), a real
+  Factory ACP station (`FACTORY_STATION_SMOKE_PASS`), the goal/work ledger
+  scope harness, and the real Desktop update download
+  (`UPDATE_DOWNLOAD_E2E_PASS`) passed with local mocks and no paid model calls.
+- The real VS Code window, TUI, REPL and Factory console update notices were
+  checked against a low-version fixture; the Gitee download target was verified.
 
-### Tests and docs
+### Known issues and upgrade notes
 
-- New regression tests cover the installer engine lookup, cache accounting,
-  context-injection stability, document ranges/render/ToUnicode, permission
-  modes, non-interactive approvals, goal-job and manual-goal ledger scope,
-  subagent ledger inheritance, and peer/ledger scoping.
-- The bilingual tutorial PDFs and their editable Markdown sources were
-  refreshed for every surface.
+- Windows binaries remain unsigned; SmartScreen may warn on first run.
+- Multi-work conversations with an ambiguous back-reference (“那个/它”) still
+  ask the model to clarify rather than forcing a selector. The work selector is
+  the explicit path; this is a deliberate P2 observation item, not a release
+  blocker.
+- Peer `message`/`turn` refs are hints only; use `file`, `commit`, `work` or
+  `task` refs when a peer needs a receiver-verified target.
+- Back up the Factory database before upgrading across minor versions.
 
 </details>
