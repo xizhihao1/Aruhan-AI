@@ -1,29 +1,29 @@
-# Aruhan v2.1.46
+# Aruhan v2.1.47
 
-**Release date / 发布日期：2026-12-16** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.46/SHA256SUMS)
+**Release date / 发布日期：2026-12-16** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.47/SHA256SUMS)
 
-**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.46)**
+**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.47)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Setup-2.1.46-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-amd64-2.1.46-cn.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Setup-2.1.47-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-amd64-2.1.47-cn.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Setup-2.1.46-cn.exe) |
-| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-CLI-Setup-2.1.46-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Desktop-Setup-2.1.46-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Factory-Setup-2.1.46-cn.exe) |
-| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-windows-amd64-2.1.46-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-windows-arm64-2.1.46-cn.zip) |
-| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-darwin-amd64-2.1.46-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-darwin-arm64-2.1.46-cn.tar.gz) |
-| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-amd64-2.1.46-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-arm64-2.1.46-cn.tar.gz) |
-| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-vscode-cn.vsix) |
-| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Setup-2.1.47-cn.exe) |
+| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-CLI-Setup-2.1.47-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Desktop-Setup-2.1.47-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Factory-Setup-2.1.47-cn.exe) |
+| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-windows-amd64-2.1.47-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-windows-arm64-2.1.47-cn.zip) |
+| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-darwin-amd64-2.1.47-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-darwin-arm64-2.1.47-cn.tar.gz) |
+| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-amd64-2.1.47-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-arm64-2.1.47-cn.tar.gz) |
+| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-vscode-cn.vsix) |
+| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md)；
 完整资产列表在页面最下方。
@@ -31,78 +31,105 @@
 ## 中文
 
 
-v2.1.46 完成 T0.8 证据权威影子证书验证，并清理 Desktop 与 VS Code 中误导性的
-验收投影噪音。
+v2.1.47 在全部客户端加入国内版授权网关与付费墙体验，默认免费体验期改为
+10 天，并纳入 2.1.46 之后的 Desktop 自动续跑分组、启动/关闭性能优化与
+Peer 注册表等工作。
 
-### 证据与权威
+### 授权与付费墙
 
-- approved/final 九领域影子证书闸门在 `strict` 与 `separate` 下均通过：
-  231 次比较、179 条最终比较、0 material 分歧、0 损坏行、3 配置 / 9 领域。
-  默认证据权威仍为 `auto`，切换默认仍是单独的已评审变更。
-- 修复说明性中文“占位”误报、人工卡点拆分片段清理、advisory remaining 分类、
-  中间/最终影子阶段判定，以及 E5 人工审批/待处理状态处理。
-- 目标产物指纹改为工作区位置无关：复制/移动工作区不再让相同文件的有效指纹
-  失效；内容变化仍会让审批失效。
-- 领域证据工具（`DataCheck`、`ResearchCheck`、`OpsCheck`、`MediaCheck`、
-  `CreativeCheck`）在所有工具 profile 中保留，保证 `code`/`docs` 下跨域任务
-  仍能生成所需报告。
+- **默认免费体验期 10 天**：发布构建注入从用户首次运行起算的 10 天试用期，
+  使用加密的 `trial.json` + 锚点防重置；CLI、TUI、daemon/Desktop 与 VS Code
+  均显示本地化到期提示。特殊测试构建仍可通过 `-TrialDays 0` 关闭限制。
+- **国内版授权网关**：CLI、TUI、daemon、Desktop、VS Code 和 Factory API 网关
+  接入 Ed25519 签名租约校验；授权服务不可达时保留本地试用回退。
+  `aruhan entitlement status|refresh|plans|buy|order` 提供命令行授权流程；
+  只读维护命令 `sbom`/`licenses` 继续豁免。
+- **套餐与购买流程**：授权服务与各端付费墙提供周付、月付、季付、年付与永久
+  买断套餐；仅对受支持的 `alipays`/图片链接展示支付宝二维码。
+- **各端付费墙体验**：
+  - CLI/TUI：交互式套餐选择、二维码/链接展示、剪贴板复制、轮询支付结果并自动
+    解锁继续启动。
+  - Desktop：付费弹窗可关闭并保留常驻重开入口，每 30 秒复查状态；SSE 转发
+    daemon 的早期 `-32010` 错误并清理卡住的思考状态。
+  - VS Code：状态栏“使用授权已到期”入口与命令、付费 Webview 面板（套餐/
+    二维码/订单轮询），缓存即时打开（面板约 0.1 秒出现，不再等待授权服务）；
+    欠费时在聊天框发送消息会直接弹出付费面板，不再只显示通用错误。
+  - Factory 控制台：402 付费响应展示二维码与本地化套餐名。
+- **授权服务运维**：增加按设备/按 IP 限流、周付/季付套餐配置，并更新无服务器
+  部署与试用文档；其余配置与文档默认值统一为 10 天。
 
-### 验收投影体验
+### Desktop、客户端与运行时
 
-- 无领域信号的通用/续跑消息不再默认落到 `comms` 域或显示无关验收标准；
-  旧会话遗留的伪 comms 契约会被忽略。
-- 在真实 provider 实现前移除 comms 的 `elements` 空标准；真实沟通任务保留
-  语气/语境人工闸门。
-- Desktop 与 VS Code 的验收标准文案跟随界面语言（按 domain + criterion id
-  映射；未知/自定义标准保留原文）。
-- 证据设置开关保持不变；除修正 triage/验收投影外没有切换默认行为。
+- 同一任务的自动继续轮次合并为单张回合卡片，带续跑分隔线和唯一的复制/重新
+  生成操作栏；历史与跨端镜像折叠相邻续跑分段。
+- 验收投影按真实领域信号门控：通用/续跑回合不再默认落到 `comms`，移除未实现
+  的 comms `elements` 标准，并减少结果卡片噪音。
+- 任务级“自动续跑”开关改名为 **“子代理续跑”**（英文 Subagent follow-up），
+  避免与引擎回合内的续跑分隔线混淆；行为和默认关闭状态不变。
+- Peer 会话开放远程任务注册表，并加固 inbox/自动回合处理。
+- **启动与关闭性能**：Desktop 诊断日志不再在全局锁内逐行 fsync；审计日志改为
+  尾读最后一条 hash；codemapper 统计与提示刷新移出启动同步路径；daemon RPC
+  关闭改为等待 codemapper 关闭/WAL checkpoint 的统一清理链，消除桌面重启后
+  反复出现的分钟级后台 `quick_check`。
 
-### 自动更新、法务提示与桌面任务隔离
+### 模型目录更新
 
-- CLI/TUI（`aruhan update --auto` / `ARUHAN_AUTO_UPDATE=1`）、Desktop（设置开关）、Factory 控制台和 VS Code 扩展（下载并安装提示）支持显式开启的自动更新；下载始终做 SHA-256 校验，Windows 自动应用优先使用便携产物，校验失败不会安装。
-- Desktop 关于页、TUI 帮助/版本、VS Code 帮助、CLI `/version` 和 Factory 控制台展示联系方式与免责声明；完整条款见发布页 `DISCLAIMER.md`。
-- 修复 Desktop 在流运行期间切换任务时不同任务内容串扰：消息、结果与验收按发起任务写入，通知和停止作用于目标任务。
+- **国内版（仅国内供应商）**：按各厂商官网模型文档核对更新——GLM-5.3 → GLM-5.4，
+  商汤 SenseNova 6.8 Flash → 6.9 Flash（官方公告 6.8 Flash 将于 2026-12-28 下线），
+  豆包 Seed 2.1 Turbo（260628）→ Seed 2.2 Turbo（261215），MiniMax M3 → M4，
+  Step 5 Preview → 正式版 Step 5（最大输出 64K）。移除已归入旧版的 Qwen3.8 Max
+  与旧快照 Doubao 2.1 Pro 260628；DeepSeek、Qwen4 Max/Qwen3.8 Flash、Kimi
+  K3.1/K3、GLM-5.3 Flash/FlashX、SenseNova 6.8 Flash Lite 均在官网当前列表中，保留。
+- **国际版（仅国际供应商）**：OpenAI GPT-6.2 Astra 更新为 GPT-6.3 Astra，移除
+  已弃用的 Gemini 4 Argon 及 OpenRouter 中过时的 `gpt-6.2-astra-pro`/Argon 条目；
+  Anthropic、xAI、Groq、Ollama 现有条目均仍在官网当前列表，保持不变。
+- 未新增供应商或额外模型位，国内版与国际版目录保持严格隔离。目录版本升至 19，
+  并在退役表登记被替换条目，存量用户目录自动升级；Desktop 兜底预设、国际版默认
+  模型、引擎兜底表与计费价格表同步对齐。
 
 ### 验证
 
-- `ba74d98c` 干净工作树 `scripts/ci.sh --full` 全部 13 个步骤通过。在最终功能
-  提交 `71ebdc5e` 上，gofmt、build、vet、全量 Go 测试、plan-check、i18n 门禁、
-  govulncheck、npm audit、服务安装脚本检查、Web 构建/测试与 VS Code 检查均
-  通过；在补齐被忽略的嵌入目录 `frontend/dist`（现为 full CI 步骤）并更新
-  任务隔离派发对应的源码顺序断言（`9a0da973`）后，桌面前端构建、桌面 Go 测试
-  与桌面前端全量测试（72 文件 / 376 测试）通过。
-- 真实 Windows Desktop/WebView2 CDP smoke 验证中文界面验收投影可见、通用
-  聊天无验收噪音（未调用付费模型）；VS Code 构建与验收 UI 测试均通过。
+- 通过 Go 测试：授权/租约校验、Factory API 授权、codemapper、审计尾读、
+  engine、daemon 流结果快照及相关 `cmd/aruhan` 包；Desktop 真实 daemon 集成
+  测试通过。
+- VS Code 扩展 `npm run build`、`npm run lint` 通过。使用重新构建的 CN 版
+  daemon 在真实 VS Code 测试实例验证：点击状态栏约 99ms 弹出面板（内容
+  ~106ms，修复前 ~2.97s）；欠费聊天输入约 151ms 弹出付费面板；刷新按钮可
+  重绘面板；周付购买创建未支付测试订单并展示支付宝二维码（约 0.66s）。未调用
+  付费模型、未完成真实支付。
+- 模型目录按各厂商官网模型页/官方模型列表核对；provider、engine、billing、
+  edition、query、session、factory 及 `cmd/aruhan` 定向测试通过。
+- CN 与 INTL 均以 `-TrialDays 10` 构建；校验和见
+  `v2.1.47-SHA256SUMS.txt` 与 `v2.1.47-SHA256SUMS-intl.txt`，已校验通过。
 
 ### 已知问题
 
-- 默认证据权威仍为 `auto`，等待单独的已评审切换决定。
-- T3.3 阈值仍为 advisory；Go 精确接口匹配需要 Go 模块根/工具链，Rust 跨文件
-  impl 链接要求简单名唯一。
 - Windows 安装包仍未签名。
+- 本地试用标记是使用护栏而非不可篡改的授权边界；付费授权以服务端租约校验为准。
+- 本次验证未执行真实支付结算，仅验证下单、二维码展示与轮询。
 
 </details>
 
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Setup-2.1.46-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-amd64-2.1.46-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Setup-2.1.47-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-amd64-2.1.47-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Setup-2.1.46-cn.exe) |
-| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-CLI-Setup-2.1.46-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Aruhan-Desktop-Setup-2.1.46-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/Factory-Setup-2.1.46-cn.exe) |
-| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-windows-amd64-2.1.46-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-windows-arm64-2.1.46-cn.zip) |
-| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-darwin-amd64-2.1.46-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-darwin-arm64-2.1.46-cn.tar.gz) |
-| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-amd64-2.1.46-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-linux-arm64-2.1.46-cn.tar.gz) |
-| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/aruhan-vscode-cn.vsix) |
-| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.46/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Setup-2.1.47-cn.exe) |
+| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-CLI-Setup-2.1.47-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Aruhan-Desktop-Setup-2.1.47-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/Factory-Setup-2.1.47-cn.exe) |
+| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-windows-amd64-2.1.47-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-windows-arm64-2.1.47-cn.zip) |
+| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-darwin-amd64-2.1.47-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-darwin-arm64-2.1.47-cn.tar.gz) |
+| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-amd64-2.1.47-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-linux-arm64-2.1.47-cn.tar.gz) |
+| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/aruhan-vscode-cn.vsix) |
+| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.47/SHA256SUMS) |
 
 Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md); the full asset list is at the bottom of this page.
@@ -110,66 +137,106 @@ Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 ## English
 
 
-v2.1.46 completes the T0.8 evidence-authority shadow certificate and removes
-misleading acceptance-projection noise from the Desktop and VS Code clients.
+v2.1.47 adds the CN entitlement gate and paywall experience across every
+surface, sets the default free trial to 10 days, and bundles the Desktop
+auto-continue grouping, startup/shutdown performance, and peer registry work
+from the 2.1.46 line.
 
-### Evidence and authority
+### Licensing and paywall
 
-- Approved/final nine-domain shadow certificate gate now passes under both
-  `strict` and `separate` policies: 231 comparisons, 179 final comparisons,
-  0 material divergence, 0 corrupt lines, 3 configurations / 9 domains.
-  Default evidence authority remains `auto`; switching it remains a separate
-  reviewed change.
-- Fixed descriptive CJK placeholder false positives, split human-gate
-  remaining-fragment handling, advisory remaining-note classification,
-  intermediate/final shadow phase handling, and E5 human approval/pending-state
+- **10-day default free trial**: release builds inject a 10-day trial counted
+  from the user's first run, with encrypted `trial.json` + anchor protection
+  and localized expiry messages across CLI, TUI, daemon/Desktop and VS Code.
+  `-TrialDays 0` still disables the limit for special builds.
+- **CN entitlement gate**: signed Ed25519 lease checks are active across CLI,
+  TUI, daemon, Desktop, VS Code and the Factory API gate; offline/local-trial
+  fallback remains available when the license service cannot be reached.
+  `aruhan entitlement status|refresh|plans|buy|order` provides the CLI
+  workflow; read-only `sbom`/`licenses` maintenance commands stay exempt.
+- **Plans and purchase flow**: weekly, monthly, quarterly, yearly and lifetime
+  plans are exposed by the license server and client paywalls; Alipay QR
+  images are shown only for supported `alipays`/image links.
+- **Paywall UX on every surface**:
+  - CLI/TUI: interactive plan picker with QR/link display, clipboard copy,
+    polling and automatic unlock continuation.
+  - Desktop: dismissible paywall modal with a persistent reopen button,
+    30-second status recheck, and early daemon `-32010` errors forwarded
+    through SSE while clearing stalled thinking state.
+  - VS Code: `使用授权已到期` status-bar entry and command, a webview paywall
+    panel with plans/QR/order polling, cached instant open (panel visible in
+    about 0.1s instead of waiting on the license server), and blocked chat
+    sends now open the paywall instead of only showing a generic error.
+  - Factory console: QR image display and localized plan names in the 402
+    paywall response.
+- **License server operations**: per-device/per-IP rate limits, weekly and
+  quarterly plan configuration, and updated serverless deployment and trial
+  documentation. Remaining config and docs defaults were aligned to 10 days.
+
+### Desktop, clients and runtime
+
+- Auto-continued rounds of one task are grouped into a single turn card with
+  a continuation divider and one copy/regenerate action bar; history and
+  cross-client mirror collapse adjacent continuation segments.
+- Acceptance projection is gated to real domain signals; generic/continuation
+  turns no longer default to `comms`, the unimplemented comms `elements`
+  criterion is removed, and outcome-card noise is reduced.
+- The task-level background-agent chip is renamed to **Subagent follow-up**
+  (`子代理续跑`) so it is not confused with the engine's in-turn continuation
+  divider; behavior and default-off state are unchanged.
+- Peer sessions expose a remote task registry and harden inbox/auto-turn
   handling.
-- Goal artifact fingerprints are workspace-location independent, so copying or
-  moving a workspace no longer invalidates a valid fingerprint over unchanged
-  files; changed content still invalidates approvals.
-- Domain evidence tools (`DataCheck`, `ResearchCheck`, `OpsCheck`,
-  `MediaCheck`, `CreativeCheck`) are retained in every tool profile so
-  cross-domain tasks under `code`/`docs` can still produce required reports.
+- **Startup and shutdown performance**: Desktop diagnostic logging no longer
+  fsyncs every line under a global lock; the audit logger tail-reads only the
+  last hash; codemapper statistics/hint refresh runs off the startup path;
+  daemon RPC shutdown waits for codemapper close/WAL checkpoint and uses the
+  shared cleanup chain, removing the repeated multi-minute background
+  `quick_check` after desktop restarts.
 
-### Acceptance projection UX
+### Model catalog refresh
 
-- Generic/continuation turns without a domain signal no longer default to the
-  `comms` domain or show unrelated acceptance criteria; legacy generic comms
-  contracts are ignored.
-- Removed the unimplemented comms `elements` criterion until a real provider
-  exists; genuine comms tasks keep the human tone/context gate.
-- Acceptance criterion statements now follow the UI language in both Desktop
-  and VS Code (mapped by domain and criterion id; unknown/custom criteria keep
-  the original statement).
-- Toggle switches and existing evidence settings are unchanged; no default
-  behavior is switched on except the corrected triage/acceptance projection.
-
-### Auto-update, legal notice and Desktop isolation
-
-- Opt-in automatic update for CLI/TUI (`aruhan update --auto` / `ARUHAN_AUTO_UPDATE=1`), Desktop (Settings toggle), Factory console and VS Code extension (Download and Install prompt); downloads remain SHA-256 verified, Windows automatic apply prefers portable artifacts, and failed verification never installs.
-- Contact and disclaimer shown in Desktop About, TUI help/version, VS Code help, CLI `/version`, and Factory console; full terms are in `DISCLAIMER.md` on the release page.
-- Desktop chat fixes cross-task content mixing when switching tasks during a running stream: messages, outcomes and acceptance are written to the originating task; notifications/stop affect the intended task.
+- **CN edition (domestic providers only)**: refreshed against each vendor's
+  official model documentation — GLM-5.3 → GLM-5.4, SenseNova 6.8 Flash →
+  6.9 Flash (the official migration notice retires 6.8 Flash on 2026-12-28),
+  Doubao Seed 2.1 Turbo (260628) → Seed 2.2 Turbo (261215), MiniMax M3 → M4,
+  and Step 5 Preview → Step 5 (64K max output). Removed the legacy Qwen3.8 Max
+  and old Doubao 2.1 Pro 260628 entries; DeepSeek, Qwen4 Max/Qwen3.8 Flash,
+  Kimi K3.1/K3, GLM-5.3 Flash/FlashX and SenseNova 6.8 Flash Lite remain as
+  officially current entries.
+- **INTL edition (international providers only)**: refreshed OpenAI GPT-6.2
+  Astra → GPT-6.3 Astra and removed the deprecated Gemini 4 Argon plus stale
+  OpenRouter `gpt-6.2-astra-pro`/Argon entries. Anthropic, xAI, Groq and
+  Ollama entries were already current on official lists and were kept.
+- No new providers or extra model slots were added; the CN and INTL catalogs
+  remain strictly separated. Catalog version bumped to 19 with retired-model
+  tombstones so existing user catalogs upgrade automatically; desktop fallback
+  presets, default INTL model, engine fallback tables and pricing entries were
+  aligned accordingly.
 
 ### Validation
 
-- Clean-tree `scripts/ci.sh --full` passed all 13 steps at `ba74d98c`. On the
-  final feature commit `71ebdc5e`, gofmt, build, vet, the full Go test suite,
-  plan-check, i18n guard, govulncheck, npm audit, service installer checks, web
-  build/tests and VS Code checks all passed; desktop frontend build, desktop Go
-  tests and the full desktop frontend suite (72 files / 376 tests) passed after
-  seeding the embedded `frontend/dist` directory (now a full-CI step) and
-  updating a stale source-order assertion for task-isolated dispatch
-  (`9a0da973`).
-- Real Windows Desktop/WebView2 CDP smoke verified the visible acceptance
-  projection in Chinese and absent noise on generic chat (no paid model call);
-  VS Code build and acceptance UI tests passed.
+- Go unit tests passed for entitlement/lease verification, Factory API
+  entitlement, codemapper, audit tail reading, engine, daemon stream result
+  snapshots and related `cmd/aruhan` packages; desktop real-daemon integration
+  test passed.
+- VS Code extension `npm run build` and `npm run lint` passed. A real VS Code
+  fixture with the rebuilt CN daemon verified: status-bar click opened the
+  paywall panel in ~99ms (~106ms to rendered content, previously ~2.97s);
+  blocked chat input opened the paywall in ~151ms; refresh re-rendered the
+  panel; weekly purchase created an unpaid test order and displayed the Alipay
+  QR (~0.66s). No paid model call or real payment was performed.
+- Model catalog changes were checked against official vendor model pages/API
+  model lists; Go tests for provider, engine, billing, edition, query, session,
+  factory and targeted `cmd/aruhan` packages passed.
+- CN and INTL editions were built with `-TrialDays 10`; checksums in
+  `v2.1.47-SHA256SUMS.txt` and `v2.1.47-SHA256SUMS-intl.txt` verified.
 
 ### Known issues
 
-- Default evidence authority remains `auto` pending a separate reviewed switch
-  decision.
-- T3.3 thresholds remain advisory; Go exact interface matching needs a Go module
-  root/toolchain, and Rust cross-file impl linking requires unique simple names.
 - Windows installers remain unsigned.
+- The local trial marker is a usage guardrail, not a tamper-proof license
+  boundary; server-side lease verification remains the authority for paid
+  licenses.
+- The live payment settlement step was not exercised in this validation; only
+  order creation, QR display and polling were verified.
 
 </details>
