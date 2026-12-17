@@ -287,6 +287,7 @@ Aruhan 会执行模型请求的工具，可能修改文件、运行命令、调�
 ## 社区与体验
 
 - **观猹产品页 / 猹评：** https://watcha.cn/products/aruhan · [主创讨论帖](https://watcha.cn/discuss/23701)
+- **GitHub Discussions（社区讨论）：** https://github.com/xizhihao1/Aruhan-AI/discussions
 - **掘金技术文章（中文）：** [Agent 说“做完了”，你到底信哪一句？](https://juejin.cn/post/7719914299359182898) · [AI 工厂的装法与目录说明](https://juejin.cn/post/7716799648997130266)
 - **碳基圈动态：** https://ai6666.com/accounts/profile/u/202f67/
 - **反馈与更新：** 欢迎在产品页或本仓库 Issues 反馈问题和需求；版本变化见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
@@ -672,6 +673,7 @@ not legal advice; obtain local counsel for your jurisdiction.
 ## Community and feedback
 
 - **Product page and reviews (Watcha):** https://watcha.cn/products/aruhan · [author discussion](https://watcha.cn/discuss/23701)
+- **GitHub Discussions (community Q&A):** https://github.com/xizhihao1/Aruhan-AI/discussions
 - **Technical articles (Juejin, Chinese):** [What does “done” mean from an Agent?](https://juejin.cn/post/7719914299359182898) · [AI factory install paths and directory layout](https://juejin.cn/post/7716799648997130266)
 - **Updates (ai6666):** https://ai6666.com/accounts/profile/u/202f67/
 - **Feedback:** product page comments or Issues in this repository; see [RELEASE_NOTES.md](RELEASE_NOTES.md) for changes.
