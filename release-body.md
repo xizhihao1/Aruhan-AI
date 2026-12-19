@@ -1,29 +1,29 @@
-# Aruhan v2.1.50
+# Aruhan v2.1.51
 
-**Release date / 发布日期：2026-12-18** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.50/SHA256SUMS)
+**Release date / 发布日期：2026-12-19** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.51/SHA256SUMS)
 
-**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.50)**
+**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.51)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Setup-2.1.50-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-amd64-2.1.50-cn.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Setup-2.1.51-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-amd64-2.1.51-cn.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Setup-2.1.50-cn.exe) |
-| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-CLI-Setup-2.1.50-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Desktop-Setup-2.1.50-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Factory-Setup-2.1.50-cn.exe) |
-| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-windows-amd64-2.1.50-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-windows-arm64-2.1.50-cn.zip) |
-| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-darwin-amd64-2.1.50-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-darwin-arm64-2.1.50-cn.tar.gz) |
-| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-amd64-2.1.50-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-arm64-2.1.50-cn.tar.gz) |
-| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-vscode-cn.vsix) |
-| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Setup-2.1.51-cn.exe) |
+| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-CLI-Setup-2.1.51-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Desktop-Setup-2.1.51-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Factory-Setup-2.1.51-cn.exe) |
+| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-windows-amd64-2.1.51-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-windows-arm64-2.1.51-cn.zip) |
+| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-darwin-amd64-2.1.51-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-darwin-arm64-2.1.51-cn.tar.gz) |
+| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-amd64-2.1.51-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-arm64-2.1.51-cn.tar.gz) |
+| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-vscode-cn.vsix) |
+| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md)；
 完整资产列表在页面最下方。
@@ -31,42 +31,50 @@
 ## 中文
 
 
-v2.1.50 是在 v2.1.49 基础上的桌面端修复版本。它解决了折叠粘贴块在切换任务
-或加载旧版草稿时，因输入框中已不存在占位符却仍被恢复为孤儿块的问题。
+v2.1.51 是桌面端与 shell 工具可靠性修复版本。它修复了 PowerShell 工具在
+安装目录而非工作区执行的问题，修正了绝对路径工作区重定向被风险门禁误判的
+问题，并清除了 `/init` 等 RPC 命令输出中的终端颜色转义符。
 
-### 桌面端粘贴块修复
+### PowerShell 与 shell 工具
 
-- **加载与保存时清理孤儿块**：从磁盘加载的输入区快照以及写回单任务存储的
-  快照，现在都会校验并保留占位符 `[⟦paste:<id>⟧]` 仍存在于输入中的粘贴块；
-  旧版本留下的空输入加残留块快照会在启动时被丢弃。
-- **任务切换时重新同步粘贴块**：切换到输入同样为空的目标任务时，会把保存的
-  粘贴块与目标输入一起清理并恢复；清理副作用也会监听粘贴块列表变化，不再
-  只监听输入内容变化。
-- **后台发送清空粘贴块**：后台发送改用统一的输入清理函数，折叠粘贴块、
-  打开状态与输入框内容会一并清空。
+- **PowerShell 使用工作区根目录**：前台 `PowerShell` 工具调用现在通过
+  `EffectiveCwd(tctx)` 设置进程工作目录，与 Bash 和后台 PowerShell 一致。
+  `scripts\ci.ps1` 等相对路径会在当前工作区/worktree 中解析，而不是落到
+  Desktop 安装目录。
+- **失败信息可定位**：PowerShell 命令失败时，错误信息会附带长度受限的
+  stderr/stdout 摘要，不再只显示 `exit status 1`。
+- **脚本工具同样修复工作目录**：`ScriptREPL`（新、旧两条执行路径）和
+  `ScriptRunner` 的脚本执行进程现在都以工作区为工作目录。`ScriptRunner` 的
+  依赖安装位置保持不变，避免顺带改动项目文件。
+- **注册表风险门禁 CWD**：注册表二次高风险门禁现在使用请求上下文中的有效
+  策略 `CWD`/`WriteRoots`。`echo ok > E:\repo\ci-fast.log` 这类工作区内绝对
+  路径重定向不再被误判为越界；工作区外和受保护路径仍会拦截，没有工作区信息
+  时仍保持 fail-closed。
 
-### 包含 v2.1.49 的更新
+### 桌面端与命令输出
 
-- 引擎可靠性：影响门禁在工具不可用时自动降级，迟到证据收口待办，
-  codemapper 索引根保持同步；记忆提取剥离注入上下文与临时噪声；
-  `codemapper operation=impact` 支持 `symbols[]` 批量查询。
-- 界面与 TUI 可靠性：减少无操作性的验收判定、忽略过期契约；TUI 尺寸变化
-  与粘贴块处理加固。
-- 定时任务：单任务执行配置、运行时 ID 隔离、提示缓存预热，以及桌面端定时
-  任务对话框与顶部状态标签。
-- 默认继续提供完整工具集；分层精简模式仍通过 `ARUHAN_DYNAMIC_TOOLS=1` 显式
-  开启；跨领域任务指引和 Windows 上优先使用 Bash 执行跨平台开发命令继续
-  默认生效。
+- **`/init` 输出不再出现 ANSI 方框**：`command.run` 的 RPC 响应会剥离捕获
+  renderer 输出中的 ANSI 转义序列，Desktop 和 VS Code 会把 `/init` 及其他
+  斜杠命令结果显示为纯文本；CLI/TUI 直连路径仍保留终端颜色。
+- **历史消息显示兜底**：Desktop 渲染 system 消息时同样清理终端转义序列，
+  已有 `/init` 消息不再显示方框；已落盘的原始文本不会被改写。
+- **剪贴板测试隔离**：Windows 原生剪贴板往返测试改为显式开启
+  （`ARUHAN_TEST_CLIPBOARD=1`），普通 `go test ./...` 不再改写用户剪贴板；
+  开启时原内容为空也会恢复为空。
 
 ### 验证
 
-- `bash scripts/ci.sh --full` 在 Go 1.26.12 下通过（`gofmt`、`go build/vet`、
-  全部 Go 测试、plan-check、i18n、govulncheck、npm audit、Web 控制台、
-  VS Code 扩展、桌面端 Go 与前端）。
-- `npx vitest run test/task-composer-state.test.ts` 通过，包含新增的旧版
-  孤儿块、保存/恢复回归测试。
-- CN 与 INTL 均以 `-TrialDays 10` 重新构建；校验和见
-  `v2.1.50-SHA256SUMS.txt` 与 `v2.1.50-SHA256SUMS-intl.txt`，已校验通过。
+- 新增 Go 回归测试：PowerShell 工具工作目录、注册表高风险 CWD
+  （工作区内允许 / 无 CWD fail-closed / 工作区外拒绝）、`command.run`
+  输出去 ANSI。
+- `bash scripts/ci.sh --full` 在 Go 1.26.12 下通过（包含 410 项 Desktop
+  前端测试）。
+- 桌面端 CDP 屏幕级测试
+  （`ARUHAN_DESKTOP_POWER_INIT_ONLY=1 node hanger-go/scripts/desktop-cdp-smoke.mjs`）
+  在真实 Wails 窗口通过：PowerShell 工具在工作区执行相对路径读取和工作区内
+  绝对路径重定向，`/init --local` 输出干净中文文本且无 ANSI 方框。
+- CN 与 INTL 均以 `-TrialDays 10` 构建；校验和见
+  `v2.1.51-SHA256SUMS.txt` 与 `v2.1.51-SHA256SUMS-intl.txt`，已校验通过。
 
 ### 已知问题
 
@@ -79,23 +87,23 @@ v2.1.50 是在 v2.1.49 基础上的桌面端修复版本。它解决了折叠粘
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Setup-2.1.50-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-amd64-2.1.50-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Setup-2.1.51-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-amd64-2.1.51-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Setup-2.1.50-cn.exe) |
-| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-CLI-Setup-2.1.50-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Aruhan-Desktop-Setup-2.1.50-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/Factory-Setup-2.1.50-cn.exe) |
-| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-windows-amd64-2.1.50-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-windows-arm64-2.1.50-cn.zip) |
-| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-darwin-amd64-2.1.50-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-darwin-arm64-2.1.50-cn.tar.gz) |
-| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-amd64-2.1.50-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-linux-arm64-2.1.50-cn.tar.gz) |
-| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/aruhan-vscode-cn.vsix) |
-| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.50/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Setup-2.1.51-cn.exe) |
+| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-CLI-Setup-2.1.51-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Aruhan-Desktop-Setup-2.1.51-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/Factory-Setup-2.1.51-cn.exe) |
+| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-windows-amd64-2.1.51-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-windows-arm64-2.1.51-cn.zip) |
+| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-darwin-amd64-2.1.51-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-darwin-arm64-2.1.51-cn.tar.gz) |
+| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-amd64-2.1.51-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-linux-arm64-2.1.51-cn.tar.gz) |
+| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/aruhan-vscode-cn.vsix) |
+| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.51/SHA256SUMS) |
 
 Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md); the full asset list is at the bottom of this page.
@@ -103,47 +111,60 @@ Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 ## English
 
 
-v2.1.50 is a Desktop patch release on top of v2.1.49. It fixes folded paste
-blocks that no longer matched the composer input being restored as orphans
-when switching tasks or loading legacy saved drafts.
+v2.1.51 is a Desktop and shell-tool reliability patch. It fixes PowerShell
+tool commands running in the install directory instead of the workspace,
+corrects a risk-gate false positive for absolute workspace redirects, and
+removes raw terminal color escapes from `/init` and other RPC command output.
 
-### Desktop paste-block fix
+### PowerShell and shell tools
 
-- **Orphan blocks are pruned on load and save**: composer snapshots loaded from
-  disk and snapshots written back to the per-task store now keep only paste
-  blocks whose `[⟦paste:<id>⟧]` placeholder is still present in the input.
-  Legacy empty-input snapshots with leftover blocks are discarded on startup.
-- **Task switches always resynchronize blocks**: when switching to a task whose
-  input is also empty, the saved paste blocks are pruned and restored together
-  with the target input; the composer cleanup effect also runs when the paste
-  block list changes, not only when the input changes.
-- **Background send clears blocks**: background sending now uses the shared
-  input-clearing helper so folded blocks, open paste state, and input are
-  cleared together.
+- **PowerShell uses the workspace root**: foreground `PowerShell` tool calls now
+  set the process working directory from `EffectiveCwd(tctx)`, matching Bash
+  and background PowerShell. Relative paths in commands such as
+  `scripts\ci.ps1` resolve in the active workspace/worktree instead of the
+  Desktop installation directory.
+- **Actionable failure details**: when a PowerShell command fails, the error
+  message now includes a bounded stderr/stdout excerpt instead of only
+  `exit status 1`.
+- **Same working-directory fix for script tools**: `ScriptREPL` (both active
+  and legacy execution paths) and the `ScriptRunner` script process now run
+  with the workspace working directory. `ScriptRunner` dependency-install
+  behavior is intentionally unchanged to avoid modifying project files as a
+  side effect.
+- **Registry risk-gate CWD**: the registry's second high-risk gate now uses the
+  effective policy `CWD`/`WriteRoots` from the request context. A workspace
+  absolute-path redirection such as `echo ok > E:\repo\ci-fast.log` is no
+  longer rejected as outside the workspace; outside-workspace and protected
+  paths remain blocked, and requests with no CWD remain fail-closed.
 
-### Included from v2.1.49
+### Desktop and command output
 
-- Engine reliability: impact gates degrade cleanly when their tool is
-  unavailable, late evidence closes pending items, and the codemapper index
-  root stays in sync; memory extraction strips injected context and transient
-  noise; `codemapper operation=impact` supports `symbols[]` batches.
-- UI and TUI reliability: fewer unactionable acceptance verdicts, stale
-  contracts ignored, TUI resize stability and paste-block handling hardened.
-- Scheduled tasks: per-task execution profiles, isolated runtime ids, prompt
-  cache warmup, and Desktop cron schedule dialog/header pills.
-- The full tool catalog remains available by default; tiered exposure stays
-  opt-in via `ARUHAN_DYNAMIC_TOOLS=1`. Cross-domain guidance and the Windows
-  Bash preference for cross-platform developer commands remain enabled.
+- **No more ANSI boxes in `/init` output**: `command.run` RPC responses strip
+  ANSI escape sequences from captured renderer output, so Desktop and VS Code
+  render `/init` and other slash-command results as plain text. CLI/TUI keep
+  terminal colors on their direct renderer path.
+- **Legacy message display**: Desktop also strips terminal escapes when
+  rendering system messages, so existing `/init` messages no longer show
+  boxes. Existing stored raw text is not rewritten.
+- **Clipboard test isolation**: the Windows native clipboard round-trip test is
+  now opt-in (`ARUHAN_TEST_CLIPBOARD=1`), so ordinary `go test ./...` runs no
+  longer overwrite the user's clipboard; when enabled it also restores an
+  originally-empty clipboard.
 
 ### Validation
 
-- `bash scripts/ci.sh --full` passed on Go 1.26.12 (`gofmt`, `go build/vet`,
-  all Go tests, plan-check, i18n, govulncheck, npm audit, web console, VS Code
-  extension, Desktop Go and frontend).
-- `npx vitest run test/task-composer-state.test.ts` passed, including the new
-  legacy orphan-block and save/restore regression tests.
-- CN and INTL editions were rebuilt with `-TrialDays 10`; checksums in
-  `v2.1.50-SHA256SUMS.txt` and `v2.1.50-SHA256SUMS-intl.txt` verified.
+- Added Go regression tests for PowerShell tool working directory, registry
+  high-risk CWD handling (inside allowed / no-CWD fail-closed / outside
+  denied), and ANSI-free `command.run` output.
+- `bash scripts/ci.sh --full` passed on Go 1.26.12 (including 410 Desktop
+  frontend tests).
+- Desktop CDP screen-level test
+  (`ARUHAN_DESKTOP_POWER_INIT_ONLY=1 node hanger-go/scripts/desktop-cdp-smoke.mjs`)
+  passed in a real Wails window: a PowerShell tool call executed in the
+  workspace with a relative file read and an absolute in-workspace redirect,
+  and `/init --local` rendered clean Chinese text with no ANSI boxes.
+- CN and INTL editions were built with `-TrialDays 10`; checksums in
+  `v2.1.51-SHA256SUMS.txt` and `v2.1.51-SHA256SUMS-intl.txt` verified.
 
 ### Known issues
 
