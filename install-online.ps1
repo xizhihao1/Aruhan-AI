@@ -36,7 +36,7 @@ param(
 # --- 可配置常量 ---
 $Owner   = "guleng2005"
 $Repo    = "Aruhan-AI"
-$DefaultVersion = "v2.1.54"
+$DefaultVersion = "v2.1.55"
 $BaseUrl = "https://gitee.com/$Owner/$Repo/releases/download"
 
 # --- 颜色输出辅助 ---
