@@ -1,24 +1,24 @@
 # Aruhan — China mainland edition / 国内版
 
-**Version v2.1.55** · **China mainland edition** · [Download](https://gitee.com/guleng2005/Aruhan-AI/releases) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
+**Version v2.1.56** · **China mainland edition** · [Download](https://gitee.com/guleng2005/Aruhan-AI/releases) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
 
-**⬇ [Download Aruhan 2.1.55 for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/Aruhan-Setup-2.1.55-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-linux-amd64-2.1.55-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan 2.1.56 for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/Aruhan-Setup-2.1.56-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-linux-amd64-2.1.56-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop |Single installer for the CLI and desktop app. |  [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/Aruhan-Setup-2.1.55-cn.exe) |
-| Windows | Separate installers |Install only the surface you need. |  [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/Aruhan-CLI-Setup-2.1.55-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/Aruhan-Desktop-Setup-2.1.55-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/Factory-Setup-2.1.55-cn.exe) |
-| Windows | Portable ZIP |No-install ZIP; unpack and run. |  [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-windows-amd64-2.1.55-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-windows-arm64-2.1.55-cn.zip) |
-| Windows arm64 | TUI installer |Terminal UI installer for Windows on ARM. |  [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app |Native app; headless builds serve the UI in a browser. |  [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball |CLI and TUI in a .tar.gz archive. |  [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-darwin-amd64-2.1.55-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-darwin-arm64-2.1.55-cn.tar.gz) |
-| Linux | Desktop app |Headless binary; opens a local browser UI. |  [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball |CLI, TUI and Factory in a .tar.gz archive. |  [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-linux-amd64-2.1.55-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-linux-arm64-2.1.55-cn.tar.gz) |
-| VS Code | Extension |Install from the VS Code Extensions view. |  [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/aruhan-vscode-cn.vsix) |
-| All | Integrity |Checksums for every distributed file. |  [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.55/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop |Single installer for the CLI and desktop app. |  [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/Aruhan-Setup-2.1.56-cn.exe) |
+| Windows | Separate installers |Install only the surface you need. |  [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/Aruhan-CLI-Setup-2.1.56-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/Aruhan-Desktop-Setup-2.1.56-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/Factory-Setup-2.1.56-cn.exe) |
+| Windows | Portable ZIP |No-install ZIP; unpack and run. |  [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-windows-amd64-2.1.56-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-windows-arm64-2.1.56-cn.zip) |
+| Windows arm64 | TUI installer |Terminal UI installer for Windows on ARM. |  [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app |Native app; headless builds serve the UI in a browser. |  [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball |CLI and TUI in a .tar.gz archive. |  [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-darwin-amd64-2.1.56-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-darwin-arm64-2.1.56-cn.tar.gz) |
+| Linux | Desktop app |Headless binary; opens a local browser UI. |  [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball |CLI, TUI and Factory in a .tar.gz archive. |  [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-linux-amd64-2.1.56-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-linux-arm64-2.1.56-cn.tar.gz) |
+| VS Code | Extension |Install from the VS Code Extensions view. |  [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/aruhan-vscode-cn.vsix) |
+| All | Integrity |Checksums for every distributed file. |  [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.56/SHA256SUMS) |
 
 Install, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](INSTALL.md); the full asset list is at the bottom of this page.
@@ -194,11 +194,11 @@ provider fallback.
 
 | You want | Download |
 |---|---|
-| Windows, everything (recommended) | **Aruhan-Setup-2.1.55-cn.exe** |
-| Windows CLI only | **Aruhan-CLI-Setup-2.1.55-cn.exe** |
-| Windows desktop only | **Aruhan-Desktop-Setup-2.1.55-cn.exe** |
-| Windows Factory | **Factory-Setup-2.1.55-cn.exe** |
-| Windows portable | the matching **aruhan-windows-*-2.1.55-cn.zip** |
+| Windows, everything (recommended) | **Aruhan-Setup-2.1.56-cn.exe** |
+| Windows CLI only | **Aruhan-CLI-Setup-2.1.56-cn.exe** |
+| Windows desktop only | **Aruhan-Desktop-Setup-2.1.56-cn.exe** |
+| Windows Factory | **Factory-Setup-2.1.56-cn.exe** |
+| Windows portable | the matching **aruhan-windows-*-2.1.56-cn.zip** |
 | Linux CLI / Factory | **aruhan-linux-*.tar.gz**, **factory-linux-*.tar.gz** |
 | macOS CLI / Factory | **aruhan-darwin-*.tar.gz**, **factory-darwin-*.tar.gz** |
 | Linux / macOS desktop | the matching **aruhan-desktop-*-cn** binary **plus** the **aruhan** CLI in the same directory (or on `PATH`) |
@@ -341,25 +341,25 @@ not legal advice; obtain local counsel for your jurisdiction.
 <details>
 <summary><strong>Show all 19 assets</strong></summary>
 
-- **darwin/aruhan-darwin-amd64-2.1.55-cn.tar.gz** — 46,496,877 bytes
-- **darwin/aruhan-darwin-arm64-2.1.55-cn.tar.gz** — 43,879,674 bytes
-- **darwin/factory-darwin-amd64-2.1.55-cn.tar.gz** — 48,450,520 bytes
-- **darwin/factory-darwin-arm64-2.1.55-cn.tar.gz** — 45,551,988 bytes
-- **linux/aruhan-linux-amd64-2.1.55-cn.tar.gz** — 45,791,143 bytes
-- **linux/aruhan-linux-arm64-2.1.55-cn.tar.gz** — 42,313,640 bytes
-- **linux/factory-linux-amd64-2.1.55-cn.tar.gz** — 47,716,731 bytes
-- **linux/factory-linux-arm64-2.1.55-cn.tar.gz** — 43,954,073 bytes
-- **vscode/aruhan-vscode-cn.vsix** — 95,061,594 bytes
-- **windows/Aruhan-CLI-Setup-2.1.55-cn.exe** — 23,523,791 bytes
-- **windows/Aruhan-Desktop-Setup-2.1.55-cn.exe** — 35,928,228 bytes
-- **windows/aruhan-desktop-windows-amd64-2.1.55-cn.zip** — 16,595,455 bytes
-- **windows/aruhan-desktop-windows-arm64-2.1.55-cn.zip** — 13,999,913 bytes
-- **windows/Aruhan-Setup-2.1.55-cn.exe** — 35,931,371 bytes
-- **windows/aruhan-tui-installer-windows-amd64-cn.exe** — 81,847,808 bytes
-- **windows/aruhan-tui-installer-windows-arm64-cn.exe** — 76,286,464 bytes
-- **windows/aruhan-windows-amd64-2.1.55-cn.zip** — 31,277,365 bytes
-- **windows/aruhan-windows-arm64-2.1.55-cn.zip** — 28,738,819 bytes
-- **windows/Factory-Setup-2.1.55-cn.exe** — 36,552,716 bytes
+- **darwin/aruhan-darwin-amd64-2.1.56-cn.tar.gz** — 46,496,167 bytes
+- **darwin/aruhan-darwin-arm64-2.1.56-cn.tar.gz** — 43,876,535 bytes
+- **darwin/factory-darwin-amd64-2.1.56-cn.tar.gz** — 48,447,013 bytes
+- **darwin/factory-darwin-arm64-2.1.56-cn.tar.gz** — 45,550,344 bytes
+- **linux/aruhan-linux-amd64-2.1.56-cn.tar.gz** — 45,789,378 bytes
+- **linux/aruhan-linux-arm64-2.1.56-cn.tar.gz** — 42,312,301 bytes
+- **linux/factory-linux-amd64-2.1.56-cn.tar.gz** — 47,713,971 bytes
+- **linux/factory-linux-arm64-2.1.56-cn.tar.gz** — 43,952,450 bytes
+- **vscode/aruhan-vscode-cn.vsix** — 95,057,997 bytes
+- **windows/Aruhan-CLI-Setup-2.1.56-cn.exe** — 23,525,040 bytes
+- **windows/Aruhan-Desktop-Setup-2.1.56-cn.exe** — 35,926,619 bytes
+- **windows/aruhan-desktop-windows-amd64-2.1.56-cn.zip** — 16,595,449 bytes
+- **windows/aruhan-desktop-windows-arm64-2.1.56-cn.zip** — 13,999,928 bytes
+- **windows/Aruhan-Setup-2.1.56-cn.exe** — 35,952,078 bytes
+- **windows/aruhan-tui-installer-windows-amd64-cn.exe** — 81,845,248 bytes
+- **windows/aruhan-tui-installer-windows-arm64-cn.exe** — 76,283,904 bytes
+- **windows/aruhan-windows-amd64-2.1.56-cn.zip** — 31,276,203 bytes
+- **windows/aruhan-windows-arm64-2.1.56-cn.zip** — 28,737,951 bytes
+- **windows/Factory-Setup-2.1.56-cn.exe** — 36,549,295 bytes
 
 </details>
 
