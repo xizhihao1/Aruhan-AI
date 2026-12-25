@@ -1,4 +1,4 @@
-# Install / 安装 — Aruhan v2.1.54 (China mainland edition / 国内版)
+# Install / 安装 — Aruhan v2.1.55 (China mainland edition / 国内版)
 
 ## Windows
 
