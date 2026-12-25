@@ -1,6 +1,6 @@
-# Release v2.1.55 — China mainland edition / 国内版
+# Release v2.1.56 — China mainland edition / 国内版
 
-**Version v2.1.55** · **China mainland edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
+**Version v2.1.56** · **China mainland edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
 
 Aruhan is a local-first AI engineering workspace: CLI, terminal UI, desktop
 app, VS Code extension, and the Factory control plane share one runtime and
@@ -10,25 +10,25 @@ one configuration directory. This release contains compiled artifacts only.
 
 | Asset | Bytes |
 |---|---|
-| **darwin/aruhan-darwin-amd64-2.1.55-cn.tar.gz** | 46496877 |
-| **darwin/aruhan-darwin-arm64-2.1.55-cn.tar.gz** | 43879674 |
-| **darwin/factory-darwin-amd64-2.1.55-cn.tar.gz** | 48450520 |
-| **darwin/factory-darwin-arm64-2.1.55-cn.tar.gz** | 45551988 |
-| **linux/aruhan-linux-amd64-2.1.55-cn.tar.gz** | 45791143 |
-| **linux/aruhan-linux-arm64-2.1.55-cn.tar.gz** | 42313640 |
-| **linux/factory-linux-amd64-2.1.55-cn.tar.gz** | 47716731 |
-| **linux/factory-linux-arm64-2.1.55-cn.tar.gz** | 43954073 |
-| **vscode/aruhan-vscode-cn.vsix** | 95061594 |
-| **windows/Aruhan-CLI-Setup-2.1.55-cn.exe** | 23523791 |
-| **windows/Aruhan-Desktop-Setup-2.1.55-cn.exe** | 35928228 |
-| **windows/aruhan-desktop-windows-amd64-2.1.55-cn.zip** | 16595455 |
-| **windows/aruhan-desktop-windows-arm64-2.1.55-cn.zip** | 13999913 |
-| **windows/Aruhan-Setup-2.1.55-cn.exe** | 35931371 |
-| **windows/aruhan-tui-installer-windows-amd64-cn.exe** | 81847808 |
-| **windows/aruhan-tui-installer-windows-arm64-cn.exe** | 76286464 |
-| **windows/aruhan-windows-amd64-2.1.55-cn.zip** | 31277365 |
-| **windows/aruhan-windows-arm64-2.1.55-cn.zip** | 28738819 |
-| **windows/Factory-Setup-2.1.55-cn.exe** | 36552716 |
+| **darwin/aruhan-darwin-amd64-2.1.56-cn.tar.gz** | 46496167 |
+| **darwin/aruhan-darwin-arm64-2.1.56-cn.tar.gz** | 43876535 |
+| **darwin/factory-darwin-amd64-2.1.56-cn.tar.gz** | 48447013 |
+| **darwin/factory-darwin-arm64-2.1.56-cn.tar.gz** | 45550344 |
+| **linux/aruhan-linux-amd64-2.1.56-cn.tar.gz** | 45789378 |
+| **linux/aruhan-linux-arm64-2.1.56-cn.tar.gz** | 42312301 |
+| **linux/factory-linux-amd64-2.1.56-cn.tar.gz** | 47713971 |
+| **linux/factory-linux-arm64-2.1.56-cn.tar.gz** | 43952450 |
+| **vscode/aruhan-vscode-cn.vsix** | 95057997 |
+| **windows/Aruhan-CLI-Setup-2.1.56-cn.exe** | 23525040 |
+| **windows/Aruhan-Desktop-Setup-2.1.56-cn.exe** | 35926619 |
+| **windows/aruhan-desktop-windows-amd64-2.1.56-cn.zip** | 16595449 |
+| **windows/aruhan-desktop-windows-arm64-2.1.56-cn.zip** | 13999928 |
+| **windows/Aruhan-Setup-2.1.56-cn.exe** | 35952078 |
+| **windows/aruhan-tui-installer-windows-amd64-cn.exe** | 81845248 |
+| **windows/aruhan-tui-installer-windows-arm64-cn.exe** | 76283904 |
+| **windows/aruhan-windows-amd64-2.1.56-cn.zip** | 31276203 |
+| **windows/aruhan-windows-arm64-2.1.56-cn.zip** | 28737951 |
+| **windows/Factory-Setup-2.1.56-cn.exe** | 36549295 |
 
 ## Notes / 说明
 
