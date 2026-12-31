@@ -3,10 +3,10 @@
 # install-online.sh — Aruhan 远程一键安装脚本
 #
 # 用途: Aruhan AI 智能助手 CLI 远程一键安装入口。自动检测平台/架构,
-#       从 Gitee release 下载对应 tar.gz 并安装 aruhan 到 PATH。
+#       从 GitHub release 下载对应 tar.gz 并安装 aruhan 到 PATH。
 #
 # 用法:
-#   curl -sSL https://gitee.com/guleng2005/Aruhan-AI/releases/download/v1.1.0/install-online.sh | bash
+#   curl -sSL https://github.com/xizhihao1/Aruhan/releases/download/v1.1.0/install-online.sh | bash
 #   bash install-online.sh                          # 默认安装到 ~/.local/bin
 #   bash install-online.sh --prefix=/usr/local      # 指定安装目录
 #   bash install-online.sh --version=v1.2.0         # 指定版本 (默认 v1.1.0)
@@ -21,11 +21,11 @@
 set -euo pipefail
 
 # --- 可配置常量 ---
-OWNER="guleng2005"
-REPO="Aruhan-AI"
-DEFAULT_VERSION="v2.1.56"
-# Gitee release 下载基础 URL (若 Gitee 实际 URL 格式不同, 改这里)
-BASE_URL="https://gitee.com/${OWNER}/${REPO}/releases/download"
+OWNER="xizhihao1"
+REPO="Aruhan"
+DEFAULT_VERSION="v2.1.58"
+# GitHub release 下载基础 URL (若 GitHub 实际 URL 格式不同, 改这里)
+BASE_URL="https://github.com/${OWNER}/${REPO}/releases/download"
 
 # --- 颜色输出 ---
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; NC='\033[0m'
@@ -33,10 +33,10 @@ info()  { echo -e "${GREEN}[INFO]${NC} $*"; }
 warn()  { echo -e "${YELLOW}[WARN]${NC} $*"; }
 error() { echo -e "${RED}[ERROR]${NC} $*" >&2; exit 1; }
 
-# get_latest_tag 通过 Gitee API 获取最新 release 的 tag_name。
+# get_latest_tag 通过 GitHub API 获取最新 release 的 tag_name。
 # 失败时输出空串, 由调用方回退到 DEFAULT_VERSION。
 get_latest_tag() {
-    curl -fsSL "https://gitee.com/api/v5/repos/${OWNER}/${REPO}/releases/latest" 2>/dev/null \
+    curl -fsSL "https://api.github.com/repos/${OWNER}/${REPO}/releases/latest" 2>/dev/null \
         | grep -o '"tag_name":"[^"]*"' | head -1 | sed 's/"tag_name":"//; s/"$//'
 }
 
@@ -96,7 +96,7 @@ BIN_NAME="aruhan"
 # --- 下载 ---
 # 发布资产按发行版加后缀（不带后缀的 URL 实测 404）；后缀须与
 # stage-edition-release.mjs 生成的资产名一致。
-TARBALL="aruhan-${OS}-${ARCH}-${VER}-cn.tar.gz"
+TARBALL="aruhan-${OS}-${ARCH}-${VER}-intl.tar.gz"
 URL="${BASE_URL}/${VERSION}/${TARBALL}"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
