@@ -1,6 +1,6 @@
-# Release v2.1.58 — International edition / 国际版
+# Release v2.1.58 — China mainland edition / 国内版
 
-**Version v2.1.58** · **International edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
+**Version v2.1.58** · **China mainland edition** · [README](README.md) · [Install](INSTALL.md) · [License](LICENSE) · [Disclaimer](DISCLAIMER.md)
 
 Aruhan is a local-first AI engineering workspace: CLI, terminal UI, desktop
 app, VS Code extension, and the Factory control plane share one runtime and
@@ -10,37 +10,36 @@ one configuration directory. This release contains compiled artifacts only.
 
 | Asset | Bytes |
 |---|---|
-| **darwin/aruhan-darwin-amd64-2.1.58-intl.tar.gz** | 46542961 |
-| **darwin/aruhan-darwin-arm64-2.1.58-intl.tar.gz** | 43934120 |
-| **darwin/factory-darwin-amd64-2.1.58-intl.tar.gz** | 48587868 |
-| **darwin/factory-darwin-arm64-2.1.58-intl.tar.gz** | 45685846 |
-| **linux/aruhan-linux-amd64-2.1.58-intl.tar.gz** | 45831347 |
-| **linux/aruhan-linux-arm64-2.1.58-intl.tar.gz** | 42359686 |
-| **linux/factory-linux-amd64-2.1.58-intl.tar.gz** | 47857975 |
-| **linux/factory-linux-arm64-2.1.58-intl.tar.gz** | 44084978 |
-| **vscode/aruhan-vscode-intl.vsix** | 95371370 |
-| **windows/Aruhan-CLI-Setup-2.1.58-intl.exe** | 23603237 |
-| **windows/Aruhan-Desktop-Setup-2.1.58-intl.exe** | 35952155 |
-| **windows/aruhan-desktop-windows-amd64-2.1.58-intl.zip** | 16533990 |
-| **windows/aruhan-desktop-windows-arm64-2.1.58-intl.zip** | 13956173 |
-| **windows/Aruhan-Setup-2.1.58-intl.exe** | 35963389 |
-| **windows/aruhan-tui-installer-windows-amd64-intl.exe** | 82104832 |
-| **windows/aruhan-tui-installer-windows-arm64-intl.exe** | 76509184 |
-| **windows/aruhan-windows-amd64-2.1.58-intl.zip** | 31379401 |
-| **windows/aruhan-windows-arm64-2.1.58-intl.zip** | 28832997 |
-| **windows/Factory-Setup-2.1.58-intl.exe** | 36660550 |
+| **darwin/aruhan-darwin-amd64-2.1.58-cn.tar.gz** | 46685515 |
+| **darwin/aruhan-darwin-arm64-2.1.58-cn.tar.gz** | 44053934 |
+| **darwin/factory-darwin-amd64-2.1.58-cn.tar.gz** | 48709661 |
+| **darwin/factory-darwin-arm64-2.1.58-cn.tar.gz** | 45784841 |
+| **linux/aruhan-linux-amd64-2.1.58-cn.tar.gz** | 45971380 |
+| **linux/aruhan-linux-arm64-2.1.58-cn.tar.gz** | 42473670 |
+| **linux/factory-linux-amd64-2.1.58-cn.tar.gz** | 47979576 |
+| **linux/factory-linux-arm64-2.1.58-cn.tar.gz** | 44187821 |
+| **vscode/aruhan-vscode-cn.vsix** | 95469305 |
+| **windows/Aruhan-CLI-Setup-2.1.58-cn.exe** | 23622418 |
+| **windows/Aruhan-Desktop-Setup-2.1.58-cn.exe** | 36052826 |
+| **windows/aruhan-desktop-windows-amd64-2.1.58-cn.zip** | 16643034 |
+| **windows/aruhan-desktop-windows-arm64-2.1.58-cn.zip** | 14043917 |
+| **windows/Aruhan-Setup-2.1.58-cn.exe** | 36061063 |
+| **windows/aruhan-tui-installer-windows-amd64-cn.exe** | 82181632 |
+| **windows/aruhan-tui-installer-windows-arm64-cn.exe** | 76578816 |
+| **windows/aruhan-windows-amd64-2.1.58-cn.zip** | 31405158 |
+| **windows/aruhan-windows-arm64-2.1.58-cn.zip** | 28861579 |
+| **windows/Factory-Setup-2.1.58-cn.exe** | 36739153 |
 
 ## Notes / 说明
 
-This build ships foreign model and media providers only.
-Mainland-China providers are filtered from the catalog, settings, and every
+This build only allows models and media providers operated in mainland China.
+Foreign model providers are filtered from the catalog, settings, and every
 outbound request; there is no cross-edition fallback.
-The terms of service of each provider still apply where you deploy it; you
-remain responsible for local compliance.
+Updates are checked against Gitee Releases only.
 
-本构建只包含国外模型与媒体供应商。
-中国境内供应商会从目录、设置和所有对外请求中过滤，不存在跨发行版回退。
-各供应商的服务条款在你部署地区仍然适用；本地合规由使用者负责。
+本构建仅允许中国境内运营的模型与媒体供应商。
+国外模型供应商会从目录、设置和所有对外请求中过滤，不存在跨发行版回退。
+更新仅检查 Gitee Releases。
 
 ## Licensing / 授权
 
