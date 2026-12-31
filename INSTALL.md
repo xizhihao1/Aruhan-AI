@@ -1,18 +1,18 @@
-# Install / 安装 — Aruhan v2.1.56 (China mainland edition / 国内版)
+# Install / 安装 — Aruhan v2.1.58 (International edition / 国际版)
 
 ## Windows
 
-1. Download `aruhan-windows-amd64-cn.exe` (CLI) or the desktop installer
+1. Download `aruhan-windows-amd64-intl.exe` (CLI) or the desktop installer
    asset from this release.
 2. Put the CLI on `PATH`, or run it from the download directory:
-   `.aruhan-windows-amd64-cn.exe --version`.
+   `.aruhan-windows-amd64-intl.exe --version`.
 3. The desktop installer creates Start Menu entries and registers the
    uninstaller.
 
 ## Linux
 
 ```bash
-tar -xzf aruhan-linux-amd64-cn.tar.gz
+tar -xzf aruhan-linux-amd64-intl.tar.gz
 install -m 0755 aruhan ~/.local/bin/aruhan
 aruhan --version
 ```
@@ -35,7 +35,7 @@ The desktop binary is a front end, not a second engine: keep the extracted
 Install the `.vsix` asset:
 
 ```bash
-code --install-extension <file>-cn.vsix
+code --install-extension <file>-intl.vsix
 ```
 
 ## Run
@@ -54,25 +54,25 @@ factory serve           # Factory control plane, console at :8787/console/
 sha256sum -c SHA256SUMS
 ```
 
-Every China mainland edition build reports its edition:
+Every International edition build reports its edition:
 
 ```bash
-aruhan --version   # aruhan <version> (CN edition)
+aruhan --version   # aruhan <version> (International edition)
 ```
 
 ## 中文
 
 ## Windows
 
-1. 下载 `aruhan-windows-amd64-cn.exe`（CLI）或本 Release 中的桌面安装包。
+1. 下载 `aruhan-windows-amd64-intl.exe`（CLI）或本 Release 中的桌面安装包。
 2. 将 CLI 加入 `PATH`，或直接在下载目录运行
-   `.aruhan-windows-amd64-cn.exe --version`。
+   `.aruhan-windows-amd64-intl.exe --version`。
 3. 桌面安装包会创建开始菜单项并注册卸载程序。
 
 ## Linux
 
 ```bash
-tar -xzf aruhan-linux-amd64-cn.tar.gz
+tar -xzf aruhan-linux-amd64-intl.tar.gz
 install -m 0755 aruhan ~/.local/bin/aruhan
 aruhan --version
 ```
@@ -88,7 +88,7 @@ aruhan --version
 安装本 Release 中的 `.vsix`：
 
 ```bash
-code --install-extension <file>-cn.vsix
+code --install-extension <file>-intl.vsix
 ```
 
 ## 运行
@@ -107,8 +107,8 @@ factory serve           # Factory 控制面，控制台 :8787/console/
 sha256sum -c SHA256SUMS
 ```
 
-国内版构建可通过版本号确认发行版：
+国际版构建可通过版本号确认发行版：
 
 ```bash
-aruhan --version   # aruhan <版本号> (CN edition)
+aruhan --version   # aruhan <版本号> (International edition)
 ```
