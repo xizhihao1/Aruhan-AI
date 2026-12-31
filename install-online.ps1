@@ -3,7 +3,7 @@
     Aruhan AI 智能助手 CLI 远程一键安装脚本 (Windows)
 
 .DESCRIPTION
-    自动检测 Windows 架构 (amd64/arm64), 从 GitHub release 下载对应 .zip
+    自动检测 Windows 架构 (amd64/arm64), 从 Gitee release 下载对应 .zip
     并安装 aruhan.exe 到用户目录, 配置 PATH 与 ARUHAN_BINARY 环境变量。
     下载后自动通过 SHA256SUMS 校验安装包完整性。
 
@@ -17,7 +17,7 @@
 
 .EXAMPLE
     # 一键安装 (PowerShell)
-    irm https://raw.githubusercontent.com/xizhihao1/Aruhan/main/install-online.ps1 | iex
+    irm https://gitee.com/guleng2005/Aruhan-AI/raw/master/install-online.ps1 | iex
 
 .EXAMPLE
     # 指定版本
@@ -34,10 +34,10 @@ param(
 )
 
 # --- 可配置常量 ---
-$Owner   = "xizhihao1"
-$Repo    = "Aruhan"
+$Owner   = "guleng2005"
+$Repo    = "Aruhan-AI"
 $DefaultVersion = "v2.1.58"
-$BaseUrl = "https://github.com/$Owner/$Repo/releases/download"
+$BaseUrl = "https://gitee.com/$Owner/$Repo/releases/download"
 
 # --- 颜色输出辅助 ---
 function Write-Info($msg)  { Write-Host "[INFO]  $msg" -ForegroundColor Green }
@@ -47,7 +47,7 @@ function Write-Err($msg)   { Write-Host "[ERROR] $msg" -ForegroundColor Red; exi
 # --- 获取最新版本 tag ---
 function Get-LatestTag {
     try {
-        $resp = Invoke-RestMethod -Uri "https://api.github.com/repos/$Owner/$Repo/releases/latest" -Method Get -ErrorAction Stop
+        $resp = Invoke-RestMethod -Uri "https://gitee.com/api/v5/repos/$Owner/$Repo/releases/latest" -Method Get -ErrorAction Stop
         return $resp.tag_name
     } catch {
         return ""
@@ -89,7 +89,7 @@ $BinName    = "aruhan.exe"
 
 # --- 下载 ---
 # 发布资产按发行版加后缀；后缀须与 stage-edition-release.mjs 生成的资产名一致。
-$ZipName = "aruhan-windows-$Arch-$Ver-intl.zip"
+$ZipName = "aruhan-windows-$Arch-$Ver-cn.zip"
 $Url     = "$BaseUrl/$Version/$ZipName"
 $TmpDir  = Join-Path ([System.IO.Path]::GetTempPath()) ("aruhan-install-" + [System.Guid]::NewGuid().ToString("N").Substring(0,8))
 
