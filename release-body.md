@@ -1,29 +1,29 @@
-# Aruhan v2.1.58
+# Aruhan v2.1.59
 
-**Release date / 发布日期：2026-12-31** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.58/SHA256SUMS)
+**Release date / 发布日期：2027-01-01** · [CN checksums](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/SHA256SUMS) · [INTL checksums](https://github.com/xizhihao1/Aruhan/releases/download/v2.1.59/SHA256SUMS)
 
-**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.58)**
+**⬇ [下载 / Download](https://gitee.com/guleng2005/Aruhan-AI/releases/tag/v2.1.59)**
 
 <details name="lang">
 <summary><strong>中文 / Chinese</strong></summary>
 
-**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Setup-2.1.58-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-cn.tar.gz) · 全部平台见下表
+**⬇ [立即下载 Windows 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Setup-2.1.59-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-cn.tar.gz) · 全部平台见下表
 
 ## 下载 / Download
 
 | 平台 | 安装包 | 说明 | 下载 |
 |---|---|---|---|
-| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Setup-2.1.58-cn.exe) |
-| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-CLI-Setup-2.1.58-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Desktop-Setup-2.1.58-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Factory-Setup-2.1.58-cn.exe) |
-| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-windows-amd64-2.1.58-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-windows-arm64-2.1.58-cn.zip) |
-| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-darwin-amd64-2.1.58-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-darwin-arm64-2.1.58-cn.tar.gz) |
-| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-arm64-2.1.58-cn.tar.gz) |
-| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-vscode-cn.vsix) |
-| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/SHA256SUMS) |
+| Windows | 合集：CLI + 桌面 | 一次安装 CLI 与桌面端。 | [Aruhan 安装包](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Setup-2.1.59-cn.exe) |
+| Windows | 单独安装包 | 只安装需要的端。 | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-CLI-Setup-2.1.59-cn.exe) · [桌面](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Desktop-Setup-2.1.59-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Factory-Setup-2.1.59-cn.exe) |
+| Windows | 便携 ZIP | 免安装，解压即用。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-windows-amd64-2.1.59-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-windows-arm64-2.1.59-cn.zip) |
+| Windows arm64 | TUI 安装器 | Windows ARM 终端界面安装器。 | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 构建用浏览器打开界面。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI 压缩包 | CLI 与 TUI 的 tar.gz 压缩包。 | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-darwin-amd64-2.1.59-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-darwin-arm64-2.1.59-cn.tar.gz) |
+| Linux | 桌面应用 | 原生前端；请把匹配的 CLI 放在同一目录（或加入 `PATH`）。headless 二进制启动后用浏览器打开界面。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory 压缩包 | CLI、TUI 与 Factory 的 tar.gz 压缩包。 | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-arm64-2.1.59-cn.tar.gz) |
+| VS Code | 扩展 | 在 VS Code 扩展视图安装。 | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-vscode-cn.vsix) |
+| 全部 | 完整性校验 | 所有分发文件的校验和。 | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/SHA256SUMS) |
 
 安装、升级、PATH、Gatekeeper 与 SmartScreen 说明见 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md)；
 完整资产列表在页面最下方。
@@ -31,131 +31,134 @@
 ## 中文
 
 
-v2.1.58 取代已撤回的 v2.1.57：完整包含 v2.1.57 的内容（默认关闭的 token
-消耗控制开关、国内版 `opc66` 中转供应商、引擎与 codemapper 修复、一键更新、
-国内版强制在线授权配置），并加入其后的工作区/任务隔离、模型路由、Factory
-控制台 v3、Factory adopt→交付链路加固，以及已完成运行的源码导出。
+v2.1.59 是终端体验与模型可见性版本：落地 TUI 显示设计 v1（信息分层、
+贯穿整窗的横线取代闭合方框、经典 conhost 字形降级、审批/输入/帮助重做），
+让各端都能看到并选择所有已配置供应商的模型，并在 TUI 与 CLI 中让相邻工具
+调用之间空一行。
 
-### 各端工作区与任务隔离
+### TUI 显示设计 v1（CLI / TUI / 主题）
 
-- **桌面端工作区权威**：daemon 离线时 `/api/workspace/list|set_active` 不再
-  返回或写入本地权威（返回 503 + `pending=true` 并显示可见提示）；daemon
-  就绪后按 cwd 应用挂起的切换。侧栏停止动作接入 `abortByTask`，发送守卫
-  可见且不丢草稿；预览边界按请求的 `workspace_id` 判定（任务工作区内
-  file.read 为 200，跨工作区为 403）。
-- **跨项目任务隔离**：任务激活在同一步内对齐任务、所属工作区与消息列表；
-  启动时按任务所属项目恢复；无任务草稿按工作区分域保存；会话列表恢复时先切到
-  会话所属项目。引擎侧每个运行时 agent 使用自己的项目根（`buildAgentAt` /
-  `SetProjectRoot`），checkpoint 管理器、rules、codemapper 过滤、契约证据以及
-  默认账本/长任务目录均按根隔离。`session.list` 返回 `cwd` / `workspace_id` /
-  `project_id`；VS Code `restoreLastSession` 要求 cwd 匹配；CLI/TUI 跨项目
-  恢复时给出提示。
-- **运行中任务并发**：A 任务运行时在其它任务（或其它项目）发送不会串进 A 的
-  历史。桌面端按任务维护 stream、task id 与中止控制器；daemon 对桌面端请求把
-  `@file` 引用上下文只追加到本请求的消息列表，不再写入共享会话归档。
-- **VS Code**：按会话固定模型、从版本层配置读取模型、daemon 并发连接去重。
+- **单一瞬时槽**：底部常驻区只显示一行活动状态（工具运行 / 思考 / 压缩，含
+  spinner 与耗时），不再叠多个 spinner；推理头是静态一行，结束后变成
+  `思考 x.xs · ~N tok · N 行`。
+- **状态栏与 banner**：状态栏常驻一行核心信息（权限 · 范围 · 模型 · ctx；
+  第二行仅在 Notice、选区、鼠标归还或滚离底部时出现，Ctrl+S 展开/收起会话
+  指标）。banner 压缩为两行（版本 · provider/model · 权限 · 范围 · cwd 加
+  提示），窄终端只打一行。CLI 的 `PrintStatusBar` 同样只打核心字段，其余
+  明细移到 `/status` 与 `/doctor`。
+- **贯穿整窗的横线取代闭合框**：输入框、帮助浮层、审批区统一改为上下两条
+  贯穿整个窗口宽度的横线（右端贴齐窗口右缘，随 resize 重新计算，不画左右
+  竖边或圆角；ASCII/`--accessible` 终端退化为 `-`）。版面预算与物理高度按
+  整窗列数计算，并为东亚歧义宽度字符预留额外列。
+- **审批区**：上下两条整宽横线 + 内容缩进 2 列，右侧风险徽章
+  （`高危 · 命令执行`），`m:ss` 倒计时、对象行、diff 预览、单行选项；
+  Ctrl+C 拒绝并中断；超时后卡片收起，在瞬时槽显示 3 秒提示。
+- **补全菜单**：贴在输入框上方并自身限高，随选中项滚动（上下方向键可以到达
+  折叠项），显示上方/下方剩余条目数。
+- **结果徽章**：单行 `本轮结果 · 已完成 · 3.2s · N 工具 · 验证通过`，状态词
+  按结果着色；验收明细并入徽章或另起阻断行；有结构化结论时不再输出旧的
+  摘要尾注。
+- **主题**：Markdown、状态栏 pill、工具卡、上下文条、消息前缀只从
+  `theme.Current()` 取色（新增标题/行内码/引用/diff/pill token），不再有裸色值。
+- **经典 Windows conhost**：新宋体缺 `❯ ▸ ▾ ⎋ ⚡ ✗ ⠋ ⎿ ↳ ░ ⋮ ⏳ ℹ`；
+  `internal/tui.LegacyConsoleGlyphs()` 识别经典控制台窗口类并替换为实机验证
+  可渲染的等价字形（`› ▶ ▼ Esc × . └ ≡`、ASCII spinner），Windows Terminal /
+  ConPTY / Linux / macOS 保留完整字形。`--ascii-icons` 可独立于颜色强制
+  ASCII 图标。
+- **CLI 对齐**：审批提示本地化并带剩余时间；banner 共用两行/小终端逻辑；
+  工具卡与状态栏文案一致。
+- **文档**：`docs/design/tui-v1/`（README、`mockups.html` 与七张参考截图）
+  记录设计与 conhost 实机发现。
 
-### 供应商与模型路由
+### 各端已配置供应商与模型可见性
 
-- **显式优先的供应商选择**：移除旧的 `provider_preference_*` 兜底。请求按
-  显式供应商、目录中的唯一归属或无歧义默认值解析；多供应商同名的模型判为
-  `ambiguous` 而不再猜测，供应商/模型不匹配报错。daemon 全部入口（stream、
-  background、query、decompose、compact、provider.switch、cron、bot、
-  policy.update、schedule_model、initProvider）成对校验。
-- **同名模型切换**：Desktop、VS Code、CLI/TUI 与 Factory 均按任务固定所选的
-  `(provider, model)`；VS Code 串行化连续快速切换，避免并发写配置；Factory
-  在派发前拒绝裸同名 `-model`。
-- **环境变量与已保存配置**：`ARUHAN_PROVIDER` / `ARUHAN_MODEL` 启动期成对
-  校验；环境变量选定供应商但未给 `ARUHAN_MODEL` 时使用其自身已保存的默认
-  模型；单独出现的 `ARUHAN_PROVIDER` 不再覆盖 Factory 已保存配置。
-- **迁移与可观测性**：旧版单字段模型选择在启动时一次性分类（唯一匹配→补齐、
-  多候选→待定、未知→无效）并写审计日志（`logs/model-migration.jsonl`）；
-  供应商、模型与脱敏后的 `base_url` 贯穿 daemon 事件、Desktop `/api/doctor`、
-  CLI `/status` 与 `/doctor`、VS Code 诊断区与错误标签。
-- **上下文窗口**按 `(provider, model)` 解析。
+- **统一可用性判定**（`cmd/aruhan` 的 `providerCredentialState` /
+  `providerIsConfigured`）：API Key 来自 `aruhan.json`、供应商专属环境变量、
+  通用 `ARUHAN_PROVIDER` / `ARUHAN_ACTIVE_PROVIDER` + `ARUHAN_API_KEY` 组合，
+  或供应商已启用且免 Key，都算已配置；同名模型按 `provider/model` 成对列出
+  和选择。
+- **TUI**：`/model` 列出所有已配置供应商的模型（供应商名与标签对齐，当前
+  模型有标记）；`/provider` 与 `/model use` 接受环境变量凭据；切换后把
+  供应商与模型热重载进引擎，同步环境变量 Key 但不落盘
+  （`ProviderKeyFromEnv`），命令完成后刷新 banner/状态栏。
+- **CLI**：`/model list`、`/model use`、`/provider list`、`/provider use`、
+  `/provider current`、`aruhan model status`、`aruhan model list` 共用同一
+  判定与去重后的供应商计数。
+- **Factory**：`/api/models` 与 setup 视图把通用环境变量配置计入 configured；
+  控制台模型选择器只列已配置供应商的模型（全部未配置时才退回完整目录）。
+- **VS Code 与 Desktop**：VS Code 离线模型目录回退与 Desktop 独立
+  `model.list` / `provider.list` 同样计入专属与通用环境变量 Key。
+- **补全菜单滚动**：TUI 补全/选择菜单里折叠的条目可以用方向键到达，并显示
+  窗口上下方剩余数量。
 
-### Factory 控制台 v3 与交付
+### 工具调用间距
 
-- **控制台 v3 信息架构**：首页指挥中心（派发 composer、“需要你”、正在运行）、
-  固定“需要你”条 + 时间线 + 右侧检查器的运行工作台（就地完成门禁决策）、
-  统一待我决策队列、项目页、分组的产出与设置 tab；导航收敛为 5 个主入口 +
-  “高级与运维”折叠区。工作台在页内决策后重连 SSE，首屏单一请求、每页单一轮询。
-- **控制台服务控制**：Desktop 设置页可启动/停止/重启本地 Factory 服务并打开
-  或退出控制台；服务控制接口加固。
-- **adopt → 交付加固**：用真实存量项目跑通 `factory adopt` 到交付暴露的 14 个
-  缺陷已修复（工具审批默认值、子目录 Go 模块测试命令、contract suites、shell
-  写入目标分析、重试产物保留、影响范围过滤、AI 评审 JSON 重试、handoff JSON
-  转义修复、权限 deny 收窄等）。
-- **导出**：已完成的运行可从控制台与 `factory export` 把源码改动导回被采纳
-  仓库。
-- **存储**：运行活动与 `run.History` 分离存储，并纳入租户备份/恢复。
-
-### 引擎、工具与 codemapper
-
-- **MCP 与 ToolSearch**：工具发现按会话范围过滤；MCP 调用使用配置的超时并
-  完善 schema/错误处理。
-- **工作注册表**：损坏的工作索引自愈（隔离、`.bak` 恢复与重建）；daemon
-  允许通过授权门禁的优雅 `shutdown`。
-- **codemapper**：抽取 JavaScript 全局命名空间对象（`window.X = {...}`）为
-  namespace 符号，跨文件 `X.member(...)` 调用解析到成员并展开调用者/影响；
-  排除内置点号调用与 ES 模块文件。
-- **CLI/TUI i18n**：跨项目恢复提示在 Go bundle 双语文案中补齐。
+- **TUI**：不同工具块之间空一行（连续同类读/搜折叠为一组仍是一块；正文与
+  用户消息会重置间距）。`/resume` 回放渲染同样的间距，`/clear` 也会重置
+  工具卡索引，清屏后的第一次工具调用不会补空行。
+- **CLI / REPL**：渲染器在相邻的 `PrintToolCallStart`/`PrintToolCallDone`
+  之间插入同样的空行；任何其它输出都会清除待空行状态，提示、流式正文、
+  并行批次的连续 start 都不会多出空行。
 
 ### 兼容性
 
-- 无需手动配置或数据迁移；旧模型选择首次启动时自动迁移并写审计。
-- token 控制开关保持默认关闭；国内版 `opc66` 中转供应商与 v2.1.57 相同。
-- `session.list` 新增 `cwd`、`workspace_id`、`project_id`；`code.analyze` 与
-  `memory.compact` 接受成对的 `model` / `active_provider` 字段
-  （`shared/rpc-schema.json` 已更新）。
+- 无需手动改配置或迁移数据，现有 `aruhan.json`、`models.json`、`media.json`
+  继续可用。
+- TUI 设计沿用相同的配置键、命令与快捷键；`--ascii-icons` 是新增的可选开关。
+- 在 TUI/CLI 选择的环境变量凭据只用于当前进程，不会写入 `aruhan.json`。
 
 ### 验证
 
-- 发布树干净 worktree 完整本地门禁（`bash scripts/ci.sh --full`，退出码 0）：
-  gofmt、`go build ./...`、`go vet ./...`、`go test -count=1 ./...`（1505s）、
-  plan-check、i18n 守卫、govulncheck、npm audit、服务安装器检查、Web 控制台
-  测试与构建、VS Code 构建与检查、桌面前端构建、桌面 Go 测试与桌面 Vitest
-  （101 文件 / 579 用例）。
-- 发布提交上的多端 E2E：Web 控制台 Playwright 43/43（含 a11y 26/26）；
-  Factory 同名模型 7/7；VS Code 真实 Webview 8/8；Desktop OS 级鼠标键盘
-  17/17（同名模型）、16/16（跨项目）、41/41（运行中任务并发）；Desktop
-  真实模型 OS 屏幕操控 26/26（国内版 `opc66` `deepseek-v4.1-flash-1214`）；
-  CLI/TUI PTY 同名模型切换通过。
-- 发行版构建（`-Clean -TrialDays 10`）：国内版与国际版各定版 71 个文件
-  （`EDITION.json` 列出 47 个产物）；每版 34 个二进制通过 token 门禁与文本
-  泄漏扫描；`aruhan --version` 报告 `2.1.58 (CN edition)` 与
-  `2.1.58 (International edition)`；每版 57/57 条 SHA-256 校验通过。本版
-  清单见 `v2.1.58-SHA256SUMS.txt` / `v2.1.58-SHA256SUMS-intl.txt`。
+- 在仓库根目录执行完整本地门禁（`bash scripts/ci.sh --full`，退出码 0）：
+  gofmt、`go build ./...`、`go vet ./...`、`go test -count=1 ./...`、
+  plan-check、i18n 门禁、govulncheck、npm audit、服务安装器检查、Web 控制台
+  测试与构建、VS Code 构建与检查、桌面 Go 测试与桌面 Vitest。
+- 定向测试：`cmd/aruhan`（`TestConfiguredModelChoicesIncludesAllConfiguredProviders`、
+  `TestTUIProviderAndModelMenusListAllConfigured`、`TestCompletionMenuScrollsToSelected`、
+  `TestToolBlocksSeparatedByBlankLine`、`TestRenderSessionMessagesToolCardsSeparated`）、
+  `internal/tui`（`TestToolCallsSeparatedByBlankLine`、
+  `TestConcurrentToolStartsDoNotInsertBlankLines`）、Web `model-console` 用例、
+  VS Code `providers-fallback` / `model-switch-serialization`、桌面供应
+  商/模型用例以及 `GOOS=linux go build ./...` 交叉编译。
+- 隔离数据目录真实模型实测（配置了 `deepseek` + `opc66` 两家）：`/model`
+  菜单列出两家供应商的模型；切换到 `deepseek/deepseek-flash` 后 banner 与
+  状态栏同步更新；真实请求返回预期回复。
+- 版别构建（`-Clean -TrialDays 10`）：CN 与 INTL 各暂存 71 个文件（`EDITION.json`
+  列出 47 个产物）；令牌门禁与文本泄漏扫描通过；`aruhan --version` 显示
+  `2.1.59 (CN edition)` 与 `2.1.59 (International edition)`；各版
+  SHA-256 清单校验通过。清单见 `v2.1.59-SHA256SUMS.txt` /
+  `v2.1.59-SHA256SUMS-intl.txt`。
 
 ### 已知问题
 
 - Windows 二进制与安装包仍未签名（SmartScreen 选择“更多信息”→“仍要运行”）。
+- Windows 经典 conhost 仍使用旧字形降级；完整符号集需要现代终端
+  （Windows Terminal、ConPTY、Linux、macOS）。
 - 之前版本的既有环境相关残余保持不变（真实付费媒体/STT/视觉/PLC 设备验证、
   macOS 基线、二进制 OLE/ActiveX 不解析、PDF 外链保持离线不验证）。
-- 本版未对生产端点实测在线购买流程，也未实测旧安装器到组合安装器的迁移路径。
 
 </details>
 
 <details name="lang" open>
 <summary><strong>English</strong></summary>
 
-**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Setup-2.1.58-cn.exe)** —
-[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-cn.tar.gz) · all platforms below
+**⬇ [Download Aruhan for Windows](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Setup-2.1.59-cn.exe)** —
+[macOS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-cn) · [Linux](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-cn.tar.gz) · all platforms below
 
 ## Download / 下载
 
 | Platform | Package | What it is | Download |
 |---|---|---|---|
-| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Setup-2.1.58-cn.exe) |
-| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-CLI-Setup-2.1.58-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Aruhan-Desktop-Setup-2.1.58-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/Factory-Setup-2.1.58-cn.exe) |
-| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-windows-amd64-2.1.58-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-windows-arm64-2.1.58-cn.zip) |
-| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-tui-installer-windows-arm64-cn.exe) |
-| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-darwin-arm64-cn) |
-| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-darwin-amd64-2.1.58-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-darwin-arm64-2.1.58-cn.tar.gz) |
-| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-desktop-linux-arm64-cn) |
-| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-amd64-2.1.58-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-linux-arm64-2.1.58-cn.tar.gz) |
-| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/aruhan-vscode-cn.vsix) |
-| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.58/SHA256SUMS) |
+| Windows | Bundle: CLI + desktop | Single installer for the CLI and desktop app. | [Aruhan bundle installer](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Setup-2.1.59-cn.exe) |
+| Windows | Separate installers | Install only the surface you need. | [CLI](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-CLI-Setup-2.1.59-cn.exe) · [Desktop](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Aruhan-Desktop-Setup-2.1.59-cn.exe) · [Factory](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/Factory-Setup-2.1.59-cn.exe) |
+| Windows | Portable ZIP | No-install ZIP; unpack and run. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-windows-amd64-2.1.59-cn.zip) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-windows-arm64-2.1.59-cn.zip) |
+| Windows arm64 | TUI installer | Terminal UI installer for Windows on ARM. | [amd64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-tui-installer-windows-amd64-cn.exe) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-tui-installer-windows-arm64-cn.exe) |
+| macOS | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless builds serve the UI in a browser. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-amd64-cn) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-darwin-arm64-cn) |
+| macOS | CLI/TUI tarball | CLI and TUI in a .tar.gz archive. | [Intel](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-darwin-amd64-2.1.59-cn.tar.gz) · [Apple Silicon](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-darwin-arm64-2.1.59-cn.tar.gz) |
+| Linux | Desktop app | Native front end; keep the matching CLI in the same folder (or on `PATH`). Headless binary opens a local browser UI. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-linux-amd64-cn) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-desktop-linux-arm64-cn) |
+| Linux | CLI/TUI/Factory tarball | CLI, TUI and Factory in a .tar.gz archive. | [x64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-amd64-2.1.59-cn.tar.gz) · [arm64](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-linux-arm64-2.1.59-cn.tar.gz) |
+| VS Code | Extension | Install from the VS Code Extensions view. | [VSIX](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/aruhan-vscode-cn.vsix) |
+| All | Integrity | Checksums for every distributed file. | [SHA256SUMS](https://gitee.com/guleng2005/Aruhan-AI/releases/download/v2.1.59/SHA256SUMS) |
 
 Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 [INSTALL.md](https://gitee.com/guleng2005/Aruhan-AI/blob/master/INSTALL.md); the full asset list is at the bottom of this page.
@@ -163,142 +166,138 @@ Installation, upgrade, PATH, Gatekeeper and SmartScreen notes are in
 ## English
 
 
-v2.1.58 supersedes the withdrawn v2.1.57 and ships the full v2.1.57 content
-(opt-in token-consumption controls, the CN `opc66` relay provider, engine and
-codemapper fixes, one-click updates, mandatory CN entitlement configuration)
-plus the workspace/task isolation, provider-routing, Factory console v3 and
-Factory adopt→delivery hardening made after it, and source export from finished
-runs back to the adopted repository.
+v2.1.59 is a terminal-experience and model-visibility release. It lands the
+TUI display design v1 (information hierarchy, full-width rules instead of
+closed frames, classic-conhost glyph fallback, approval/input/help redesign),
+makes every configured provider's models visible and selectable on every
+surface, and separates consecutive tool calls with a blank line in TUI and
+CLI.
 
-### Workspace and task isolation across all surfaces
+### TUI display design v1 (CLI / TUI / themes)
 
-- **Desktop workspace authority**: `/api/workspace/list|set_active` no longer
-  returns or writes the local authority while the daemon is offline (503 with
-  `pending=true` and a visible notice); the pending switch is applied by cwd
-  when the daemon becomes ready. The sidebar stop action is wired to
-  `abortByTask`, the send guard is visible and never drops the draft, and the
-  preview boundary follows the requested `workspace_id` (file.read inside the
-  task workspace is 200, cross-workspace is 403).
-- **Cross-project task isolation**: task activation aligns the task, its
-  workspace and its message list in one reducer step; startup restores the
-  project that owns the active task; drafts for untitled tasks are kept per
-  workspace; the session picker switches to the session's project first. In
-  the engine, each runtime agent uses its own project root (`buildAgentAt` /
-  `SetProjectRoot`), with per-root checkpoint managers, rules, codemapper
-  filter, contract evidence and default ledger/longrun directories.
-  `session.list` returns `cwd` / `workspace_id` / `project_id`; VS Code's
-  `restoreLastSession` requires a matching cwd; CLI/TUI show a cross-project
-  resume notice.
-- **Concurrent running tasks**: a running task and other tasks (or other
-  projects) can send at the same time without mixing history. Desktop keeps a
-  per-task stream, task id and abort controller; the daemon appends `@file`
-  reference context to the request's own message list for Desktop requests
-  instead of writing it into the shared session archive.
-- **VS Code**: per-session model pinning, reading the model from the
-  version-layer config, and daemon connect dedupe on concurrent startup.
+- **Single transient slot**: the bottom band shows exactly one activity line
+  (tool running / thinking / compacting with spinner and elapsed) instead of
+  several overlapping spinners; the reasoning header is a static line that
+  turns from “thinking…” into `思考 x.xs · ~N tok · N 行` when done.
+- **Status bar and banner**: the permanent status bar keeps one core line
+  (permission · scope · model · ctx; the second line appears only for
+  notices, selection, mouse return or scroll-away, and Ctrl+S toggles session
+  metrics). The banner is two lines (version · provider/model · permission ·
+  scope · cwd + hint), or one line on narrow terminals. CLI `PrintStatusBar`
+  prints the same core fields only; the rest moved to `/status` and `/doctor`.
+- **Full-width rules instead of closed frames**: the input box, help overlay
+  and approval area each use two horizontal rules spanning the entire window
+  width (right end flush with the right window edge, re-measured on resize,
+  no side borders or rounded corners; ASCII/`--accessible` degrades rules to
+  `-`). Layout budgets and physical-height calculations use the full window
+  column count, reserving extra columns for East Asian ambiguous characters.
+- **Approval area**: two full-width rules with two-column content indentation,
+  a right-aligned risk badge (`高危 · 命令执行`), countdown `m:ss`, object
+  line, diff preview and a single option row; Ctrl+C rejects and interrupts;
+  on timeout the card collapses to a 3-second notice in the transient slot.
+- **Prompt menu**: completion menus sit directly above the input box with a
+  bounded height, scroll with the selected item (up/down arrow keys reach
+  folded entries) and show how many entries remain above/below.
+- **Outcome badge**: one status line
+  `本轮结果 · 已完成 · 3.2s · N 工具 · 验证通过` coloured by state; acceptance
+  detail is merged or shown on its own blocked line; the legacy summary
+  tail-line is dropped when a structured outcome exists.
+- **Themes**: Markdown, status pill, tool card, context bar and message
+  prefixes read only from `theme.Current()` tokens (new heading/inline-code/
+  quote/diff/pill tokens); no raw colour values remain.
+- **Classic Windows conhost**: NSimSun lacks `❯ ▸ ▾ ⎋ ⚡ ✗ ⠋ ⎿ ↳ ░ ⋮ ⏳ ℹ`;
+  `internal/tui.LegacyConsoleGlyphs()` detects the legacy console window class
+  and substitutes verified-renderable equivalents (`› ▶ ▼ Esc × . └ ≡`, ASCII
+  spinner) while Windows Terminal / ConPTY / Linux / macOS keep the full
+  glyphs. `--ascii-icons` forces the ASCII icon set independently of colour.
+- **CLI parity**: approval prompts are localized and carry remaining time;
+  the banner shares the two-line/small-terminal logic; tool cards and the
+  status bar use the same wording.
+- **Documentation**: `docs/design/tui-v1/` (README, `mockups.html` and seven
+  reference screenshots) specifies the design and records the conhost
+  findings.
 
-### Provider and model routing
+### Configured providers and models across all surfaces
 
-- **Explicit-first provider selection**: the legacy `provider_preference_*`
-  fallback is removed. A request resolves its provider from an explicit
-  provider, unique ownership in the catalog, or an unambiguous default; a
-  same-name model owned by several providers is `ambiguous` instead of being
-  guessed, and a provider/model mismatch is an error. All daemon entry points
-  (stream, background, query, decompose, compact, provider.switch, cron, bot,
-  policy.update, schedule_model, initProvider) validate the pair.
-- **Same-name model switching**: Desktop, VS Code, CLI/TUI and Factory all pin
-  the selected `(provider, model)` per task; VS Code serializes rapid model
-  switches to avoid concurrent config writes; Factory rejects a bare
-  same-name `-model` before dispatch.
-- **Env and saved configuration**: `ARUHAN_PROVIDER` / `ARUHAN_MODEL` are
-  validated as a pair at startup, and an env-selected provider without
-  `ARUHAN_MODEL` uses its own saved default model; an unpaired
-  `ARUHAN_PROVIDER` no longer overrides the saved Factory config.
-- **Migration and observability**: legacy single-field model selections are
-  classified once at startup (unique match → filled, multiple → pending,
-  unknown → invalid) with an audit log (`logs/model-migration.jsonl`);
-  provider, model and masked `base_url` are carried end to end in daemon
-  events, Desktop `/api/doctor`, CLI `/status` and `/doctor`, VS Code
-  diagnostics and error labels.
-- **Context window** is resolved per `(provider, model)`.
+- **One availability rule** (`providerCredentialState` / `providerIsConfigured`
+  in `cmd/aruhan`): a provider counts as configured when its API key comes
+  from `aruhan.json`, its dedicated environment variable, the generic
+  `ARUHAN_PROVIDER` / `ARUHAN_ACTIVE_PROVIDER` + `ARUHAN_API_KEY` pair, or
+  when it is enabled and keyless. Same-name models are listed and selected as
+  `provider/model` pairs.
+- **TUI**: `/model` lists the models of every configured provider (provider
+  name and label aligned, current model marked); `/provider` and `/model use`
+  accept environment-variable credentials; switching hot-reloads the
+  provider and model into the engine, syncs environment keys without writing
+  them to disk (`ProviderKeyFromEnv`) and refreshes the banner/status bar when
+  the command completes.
+- **CLI**: `/model list`, `/model use`, `/provider list`, `/provider use`,
+  `/provider current`, `aruhan model status` and `aruhan model list` share the
+  same rule and de-duplicated provider count.
+- **Factory**: `/api/models` and the setup views count the generic
+  environment-variable provider as configured; the web console model
+  selector lists only models of configured providers (falling back to the
+  full catalog only when none is configured).
+- **VS Code and Desktop**: the offline models-catalog fallback (VS Code) and
+  standalone `model.list` / `provider.list` (Desktop) also honour dedicated
+  and generic environment-variable keys.
+- **Prompt menu scrolling**: folded entries in the TUI completion/selection
+  menu can be reached with the arrow keys; the menu shows remaining counts
+  above and below the window.
 
-### Factory console v3 and delivery
+### Tool-call spacing
 
-- **Console v3 information architecture**: the console is now a working
-  workbench — home command center (dispatch composer, needs-you queue, running
-  runs), a single run workbench with a fixed needs-you bar, timeline and
-  inspector where gate decisions are made in place, a unified gates queue,
-  project pages, grouped artifacts and settings tabs; navigation is reduced to
-  five main entries plus an advanced/ops fold. The workbench reconnects its
-  SSE stream after in-page decisions, boots with a single request and polls
-  once per page.
-- **Console service controls**: start/stop/restart the local Factory service
-  and open/exit the console from the Desktop settings page, with hardened
-  service control endpoints.
-- **Adopt → delivery hardening**: 14 defects found running a real existing
-  project through `factory adopt` to delivery are fixed (tool-approval
-  defaults, nested Go module test commands, contract suites, shell
-  write-target analysis, retry artifact retention, impact scope filtering,
-  AI reviewer JSON retries, handoff JSON escape repair, permission deny
-  narrowing and more).
-- **Export**: completed runs can export their source changes back to the
-  adopted repository from the console and from `factory export`.
-- **Storage**: run activities are stored separately from `run.History` and
-  included in tenant backup/restore.
-
-### Engine, tools and codemapper
-
-- **MCP and ToolSearch**: tool discovery is filtered by session scope and MCP
-  calls use the configured timeout with schema/error handling.
-- **Work registry**: a corrupt work index self-heals (quarantine, `.bak`
-  restore and rebuild) and the daemon permits a graceful `shutdown` through
-  the entitlement gate.
-- **Codemapper**: JavaScript global namespace objects (`window.X = {...}`) are
-  extracted as namespace symbols, and cross-file `X.member(...)` calls
-  resolve to the namespace member with callers/impact expansion; built-in
-  dotted calls and module files are excluded.
-- **CLI/TUI i18n**: the cross-project resume notice is translated on both
-  sides of the Go bundle.
+- **TUI**: one blank line separates different tool blocks (consecutive
+  grouped read/search calls stay one block; text and user messages reset the
+  gap). `/resume` replay renders the same spacing, and `/clear` resets
+  tool-card indices so the next tool call starts clean.
+- **CLI / REPL**: the renderer inserts the same blank line between
+  consecutive `PrintToolCallStart`/`PrintToolCallDone` pairs; any other
+  output clears the pending gap, so prompts, streamed text and concurrent
+  batch starts never get stray blank lines.
 
 ### Compatibility
 
-- No manual configuration or data migration is required; legacy model
-  selections are migrated on first start and audited.
-- Token-control switches remain off by default; the CN `opc66` relay provider
-  is unchanged from v2.1.57.
-- `session.list` adds `cwd`, `workspace_id` and `project_id`; `code.analyze`
-  and `memory.compact` accept the paired `model` / `active_provider` fields
-  (`shared/rpc-schema.json` updated).
+- No manual configuration or data migration is required. Existing
+  `aruhan.json`, `models.json` and `media.json` files keep working.
+- The TUI design uses the same configuration keys, commands and shortcut
+  keys; `--ascii-icons` is a new opt-in switch.
+- Environment-variable credentials selected in the TUI/CLI are used for the
+  current process and never persisted into `aruhan.json`.
 
 ### Verification
 
-- Full local gate on a clean worktree of the release tree
+- Full local gate from the repository root
   (`bash scripts/ci.sh --full`, exit 0): gofmt, `go build ./...`,
-  `go vet ./...`, `go test -count=1 ./...` (1505s), plan-check, i18n guard,
+  `go vet ./...`, `go test -count=1 ./...`, plan-check, i18n guard,
   govulncheck, npm audit, service installer checks, web console tests + build,
-  VS Code build and checks, desktop frontend build, desktop Go tests and
-  desktop Vitest (101 files / 579 tests).
-- Multi-surface E2E on the release commit: Web console Playwright 43/43
-  (including a11y 26/26); Factory same-name model 7/7; VS Code real Webview
-  8/8; Desktop OS-level mouse/keyboard 17/17 (same-name model), 16/16
-  (cross-project), 41/41 (running-task concurrency); Desktop real-model
-  OS screen-control E2E 26/26 with CN `opc66` `deepseek-v4.1-flash-1214`;
-  CLI/TUI PTY same-name model switch passed.
+  VS Code build and checks, desktop Go tests and desktop Vitest.
+- Targeted tests: `cmd/aruhan` (`TestConfiguredModelChoicesIncludesAllConfiguredProviders`,
+  `TestTUIProviderAndModelMenusListAllConfigured`, `TestCompletionMenuScrollsToSelected`,
+  `TestToolBlocksSeparatedByBlankLine`, `TestRenderSessionMessagesToolCardsSeparated`),
+  `internal/tui` (`TestToolCallsSeparatedByBlankLine`,
+  `TestConcurrentToolStartsDoNotInsertBlankLines`), web `model-console` tests,
+  VS Code `providers-fallback` / `model-switch-serialization`, desktop
+  model-provider tests and cross-build `GOOS=linux go build ./...`.
+- Real-model check in an isolated data home with two configured providers
+  (`deepseek` + `opc66`): the `/model` menu listed both providers' models;
+  switching to `deepseek/deepseek-flash` updated the banner and status bar;
+  a real request returned the expected reply.
 - Edition builds (`-Clean -TrialDays 10`): CN and INTL each staged 71 files
-  (47 artifacts listed in `EDITION.json`); 34 binaries per edition passed the
-  token gate and the text leak scan; `aruhan --version` reports
-  `2.1.58 (CN edition)` and `2.1.58 (International edition)`; 57/57 SHA-256
-  entries verified per edition. Checksums: `v2.1.58-SHA256SUMS.txt` /
-  `v2.1.58-SHA256SUMS-intl.txt`.
+  (47 artifacts listed in `EDITION.json`); token gate and text leak scan
+  passed; `aruhan --version` reports `2.1.59 (CN edition)` and
+  `2.1.59 (International edition)`; SHA-256 entries verified per edition.
+  Checksums: `v2.1.59-SHA256SUMS.txt` / `v2.1.59-SHA256SUMS-intl.txt`.
 
 ### Known issues
 
 - Windows binaries and installers remain unsigned (SmartScreen: More info →
   Run anyway).
+- Classic Windows conhost still uses its legacy glyph fallback; the full
+  symbol set requires a modern terminal (Windows Terminal, ConPTY, Linux,
+  macOS).
 - Environment-dependent residuals from earlier releases remain (real paid
   media/STT/vision/PLC device verification, macOS baselines, binary
   OLE/ActiveX not parsed, PDF external links remain offline-only).
-- Live-entitlement purchase flow and the legacy-installer → combined-installer
-  migration were not exercised against production endpoints in this release.
 
 </details>
